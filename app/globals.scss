@@ -577,3 +577,31 @@ img, svg { display: block; max-width: 100%; }
   body { background: #fff; color: #111; }
   .motion-ready [data-reveal] { visibility: visible; opacity: 1; transform: none; }
 }
+
+
+.contact__copy { max-width: 410px; margin: 28px 0 0; color: $muted; font-size: 14px; line-height: 1.8; }
+.contact__channels { border-top: 1px solid $line-strong; }
+.contact-channel { display: grid; grid-template-columns: 34px minmax(0, 1fr) 24px; align-items: center; gap: 14px; min-height: 110px; border-bottom: 1px solid $line; transition: color 180ms ease, padding 180ms ease; }
+.contact-channel:hover { padding-inline: 7px; color: $rose; }
+.contact-channel__number { align-self: start; padding-top: 24px; color: $rose; font-family: $mono; font-size: 10px; }
+.contact-channel__body { display: grid; gap: 3px; min-width: 0; }
+.contact-channel__body .mono-label { font-size: 9px; }
+.contact-channel__body strong { overflow-wrap: anywhere; color: $paper; font-size: clamp(14px, 1.5vw, 18px); font-weight: 450; }
+.contact-channel__note { color: $quiet; font-size: 11px; }
+.contact-channel__arrow { justify-self: end; color: $rose; font-size: 17px; }
+.contact__socials { display: grid; grid-template-columns: minmax(180px, 0.6fr) minmax(0, 1.4fr); gap: 30px; margin-top: 64px; padding-top: 20px; border-top: 1px solid $line; }
+.contact__social-list { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 28px; }
+.contact__social-list a { display: flex; align-items: baseline; gap: 12px; padding-bottom: 7px; border-bottom: 1px solid $line; color: #d4d2da; font-size: 12px; transition: color 180ms ease, border-color 180ms ease; }
+.contact__social-list a:hover { border-color: $rose; color: $rose; }
+.contact__social-list a span { flex: 1; color: $quiet; font-size: 10px; }
+.contact__social-list a b { color: $rose; font-size: 15px; font-weight: 400; }
+
+@media (max-width: 760px) {
+  .contact__main { grid-template-columns: 1fr; gap: 42px; }
+  .contact__socials { grid-template-columns: 1fr; gap: 18px; }
+}
+
+@media (max-width: 520px) {
+  .contact-channel { grid-template-columns: 25px minmax(0, 1fr) 20px; gap: 10px; }
+  .contact__social-list { grid-template-columns: 1fr; }
+}
