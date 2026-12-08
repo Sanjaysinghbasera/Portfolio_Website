@@ -34,12 +34,12 @@ export const skillGroups = [
 
 export const education = [
   {
-    period: "2024 — 2028",
+    period: "2024 — Present",
     level: "Undergraduate",
     title: "B.Tech in Computer Science",
-    institution: "Nani Pari Simans Engineering Institute",
+    institution: "Nanhi Pari Seemant Engineering Institute",
     location: "Pithoragarh",
-    result: "CGPA 6.67",
+    result: "CGPA 6.67 · through Year 2",
   },
   {
     period: "2023",
@@ -62,6 +62,9 @@ export const contact = {
   email: "iamsanjaybasera@gmail.com",
   phone: "+91 82189 85624",
   location: "Khatima, Uttarakhand, India",
+  linkedin: "https://www.linkedin.com/in/itzsanjaybasera",
+  github: "https://github.com/Sanjaysinghbasera",
+  leetcode: "https://leetcode.com/u/Sanjaysinghbasera",
   resume: "/Sanjay_Singh_Basera_CV.pdf",
 };
 
