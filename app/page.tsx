@@ -87,7 +87,7 @@ export default function HomePage() {
           </div>
 
           <div className="hero__base">
-            <span>CS UNDERGRADUATE <i>·</i> 2024—2028</span>
+            <span>CS UNDERGRADUATE <i>·</i> 2024—PRESENT</span>
             <a href="#story">Scroll to explore <span aria-hidden="true">↓</span></a>
           </div>
         </section>
@@ -212,17 +212,31 @@ export default function HomePage() {
         </section>
 
         <section className="contact section-space page-width" id="contact" aria-labelledby="contact-title">
-          <SectionMarker number="05" label="THE CONNECTION" />
+          <SectionMarker number="05" label="LEARNING & SOCIALS" />
           <div className="contact__main">
             <div className="contact__intro" data-reveal>
-              <p className="eyebrow eyebrow--muted">A conversation can be a beginning</p>
+              <p className="eyebrow eyebrow--muted">Email, LinkedIn & social profiles</p>
               <h2 id="contact-title">Let’s start<br /><em>with a hello.</em></h2>
-              <a className="contact__email" href={`mailto:${contact.email}`}>{contact.email}<span aria-hidden="true">↗</span></a>
+              <p className="contact__copy">Reach me by email or connect on LinkedIn. Follow what I’m learning and building through my profiles.</p>
             </div>
-            <div className="contact__details" data-reveal>
-              <div><span className="mono-label">BASED IN</span><p>{contact.location}</p></div>
-              <div><span className="mono-label">PHONE</span><p><a href={`tel:${contact.phone.replaceAll(" ", "")}`}>{contact.phone}</a></p></div>
-              <a className="button button--outline" href={publicPath(contact.resume)} target="_blank" rel="noreferrer">Open the CV <span aria-hidden="true">↗</span></a>
+            <div className="contact__channels" data-reveal>
+              <a className="contact-channel" href={`mailto:${contact.email}`}>
+                <span className="contact-channel__number">01</span>
+                <span className="contact-channel__body"><span className="mono-label">EMAIL</span><strong>{contact.email}</strong><span className="contact-channel__note">Send me a message</span></span>
+                <span className="contact-channel__arrow" aria-hidden="true">↗</span>
+              </a>
+              <a className="contact-channel" href={contact.linkedin} target="_blank" rel="noreferrer">
+                <span className="contact-channel__number">02</span>
+                <span className="contact-channel__body"><span className="mono-label">LINKEDIN</span><strong>Connect with me</strong><span className="contact-channel__note">Professional profile & conversations</span></span>
+                <span className="contact-channel__arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+          <div className="contact__socials" data-reveal>
+            <span className="mono-label">LEARNING & SOCIAL PROFILES</span>
+            <div className="contact__social-list">
+              <a href={contact.github} target="_blank" rel="noreferrer">GitHub <span>@Sanjaysinghbasera</span><b aria-hidden="true">↗</b></a>
+              <a href={contact.leetcode} target="_blank" rel="noreferrer">LeetCode <span>Problem-solving profile</span><b aria-hidden="true">↗</b></a>
             </div>
           </div>
         </section>
