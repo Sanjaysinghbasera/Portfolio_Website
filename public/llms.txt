@@ -8,7 +8,11 @@
 - [CV](./Sanjay_Singh_Basera_CV.pdf): Downloadable curriculum vitae.
 
 ## Verified profile
-- B.Tech in Computer Science, 2024–2028, Nani Pari Simans Engineering Institute, Pithoragarh.
+- B.Tech in Computer Science, undergraduate, 2024–present, Nanhi Pari Seemant Engineering Institute, Pithoragarh.
+- Current CGPA: 6.67 through the first two years of the program.
 - Skills listed in the supplied CV: Python; data structures and algorithms; developing front-end skills; GitHub; Linux.
 - The CV states that a practical project portfolio is in progress and lists no completed projects.
 - Contact: iamsanjaybasera@gmail.com.
+- LinkedIn: https://www.linkedin.com/in/itzsanjaybasera
+- GitHub: https://github.com/Sanjaysinghbasera
+- LeetCode: https://leetcode.com/u/Sanjaysinghbasera
