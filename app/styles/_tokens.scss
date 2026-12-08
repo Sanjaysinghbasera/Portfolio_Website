@@ -1,0 +1,26 @@
+$ink: #090a10;
+$ink-soft: #10121c;
+$ink-raised: #171a26;
+$paper: #f3f1ec;
+$muted: #a3a4af;
+$quiet: #727582;
+$line: rgba(232, 232, 241, 0.14);
+$line-strong: rgba(232, 232, 241, 0.26);
+$rose: #d88c8e;
+$blue: #98acd9;
+$mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+$sans: Inter, "Avenir Next", Avenir, "Segoe UI", sans-serif;
+
+@mixin focus-ring {
+  outline: 2px solid $rose;
+  outline-offset: 5px;
+}
+
+@mixin page-gutter {
+  width: min(100% - 64px, 1320px);
+  margin-inline: auto;
+
+  @media (max-width: 640px) {
+    width: min(100% - 40px, 1320px);
+  }
+}

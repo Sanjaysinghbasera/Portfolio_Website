@@ -1,0 +1,72 @@
+export const navigation = [
+  { label: "Story", href: "#story", index: "01" },
+  { label: "Practice", href: "#practice", index: "02" },
+  { label: "Learning", href: "#learning", index: "03" },
+  { label: "Contact", href: "#contact", index: "04" },
+];
+
+export const skillGroups = [
+  {
+    number: "01",
+    title: "Programming",
+    items: ["Python"],
+    note: "A foundation in programming and problem solving.",
+  },
+  {
+    number: "02",
+    title: "Computer science",
+    items: ["Data structures", "Algorithms"],
+    note: "Building fluency through fundamentals and practice.",
+  },
+  {
+    number: "03",
+    title: "Development",
+    items: ["Front-end development · developing"],
+    note: "Growing from core concepts into practical interfaces.",
+  },
+  {
+    number: "04",
+    title: "Tools & environment",
+    items: ["Linux", "GitHub"],
+    note: "The working environment used for learning and building.",
+  },
+];
+
+export const education = [
+  {
+    period: "2024 — 2028",
+    level: "Undergraduate",
+    title: "B.Tech in Computer Science",
+    institution: "Nani Pari Simans Engineering Institute",
+    location: "Pithoragarh",
+    result: "CGPA 6.67",
+  },
+  {
+    period: "2023",
+    level: "Class XII · CBSE",
+    title: "Senior School Certificate Examination",
+    institution: "Florence Pub Sch Nanak Matta Sahib US NGR UK",
+    result: "65.80%",
+  },
+  {
+    period: "2021",
+    level: "Class X · CBSE",
+    title: "Secondary School Examination",
+    institution: "Kendriya Vidyalaya No. 1 Banbasa Cantt, Champawat (84014)",
+    result: "72.83%",
+  },
+];
+
+export const contact = {
+  name: "Sanjay Singh Basera",
+  email: "iamsanjaybasera@gmail.com",
+  phone: "+91 82189 85624",
+  location: "Khatima, Uttarakhand, India",
+  resume: "/Sanjay_Singh_Basera_CV.pdf",
+};
+
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+export function publicPath(path: string) {
+  return `${basePath}${path}`;
+}

@@ -1,0 +1,14 @@
+# Sanjay Singh Basera
+
+> A Computer Science student in Khatima, Uttarakhand, India, learning to turn programming fundamentals into practical software.
+
+## Portfolio
+- [Home](./): A narrative portfolio about learning, building, and becoming.
+- [Full portfolio text](./llms-full.txt): Plain text summary of the portfolio and verified background.
+- [CV](./Sanjay_Singh_Basera_CV.pdf): Downloadable curriculum vitae.
+
+## Verified profile
+- B.Tech in Computer Science, 2024–2028, Nani Pari Simans Engineering Institute, Pithoragarh.
+- Skills listed in the supplied CV: Python; data structures and algorithms; developing front-end skills; GitHub; Linux.
+- The CV states that a practical project portfolio is in progress and lists no completed projects.
+- Contact: iamsanjaybasera@gmail.com.

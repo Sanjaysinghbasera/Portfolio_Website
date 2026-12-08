@@ -1,0 +1,23 @@
+# Sanjay Singh Basera — Portfolio
+
+## Overview
+This portfolio presents Sanjay Singh Basera, a B.Tech Computer Science student and fresher based in Khatima, Uttarakhand, India. Its theme is “Still Becoming”: a factual account of a developing technical practice, rather than a claim of a finished career.
+
+## Current direction
+Sanjay is learning to turn programming problems into practical software. His current foundation includes Python, data structures and algorithms, and front-end development skills that are still developing. He works in a Linux-based environment and uses GitHub.
+
+## Projects
+The supplied CV says the practical project portfolio is in progress and lists no completed projects. The website does not attribute any completed projects, clients, or professional roles to Sanjay.
+
+## Education
+- B.Tech in Computer Science, Nani Pari Simans Engineering Institute, Pithoragarh, 2024–2028; CGPA 6.67.
+- Class XII, CBSE, Florence Pub Sch Nanak Matta Sahib US NGR UK, 2023; 65.80%.
+- Class X, CBSE, Kendriya Vidyalaya No. 1 Banbasa Cantt, Champawat (84014), 2021; 72.83%.
+
+## Objective
+Sanjay is seeking an internship opportunity to apply his technical skills, gain real-world development experience, and grow as a software developer.
+
+## Contact
+- Email: iamsanjaybasera@gmail.com
+- Phone: +91 82189 85624 (as formatted in the supplied CV: 8218985624)
+- Location: Khatima, Uttarakhand, India
