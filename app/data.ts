@@ -37,7 +37,7 @@ export const education = [
   {
     period: "2024 — Present",
     level: "Undergraduate",
-    title: "B.Tech in Computer Science",
+    title: "B.Tech in Computer Science and Engineering",
     institution: "Nanhi Pari Seemant Engineering Institute",
     location: "Pithoragarh",
     result: "Working on it",
@@ -45,7 +45,7 @@ export const education = [
   {
     period: "2023",
     level: "Class XII · CBSE",
-    title: "Senior Secondary School Examination",
+    title: "Senior School Certificate Examination",
     institution: "Florence Pub Sch Nanak Matta Sahib US NGR UK",
     result: "65.80%",
   },
