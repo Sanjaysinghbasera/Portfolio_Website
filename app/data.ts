@@ -1,8 +1,9 @@
 export const navigation = [
   { label: "Story", href: "#story", index: "01" },
   { label: "Practice", href: "#practice", index: "02" },
-  { label: "Learning", href: "#learning", index: "03" },
-  { label: "Contact", href: "#contact", index: "04" },
+  { label: "Learning", href: "#learning", index: "00" },
+  { label: "Projects", href: "#projects", index: "04" },
+  { label: "Contact", href: "#contact", index: "05" },
 ];
 
 export const skillGroups = [
