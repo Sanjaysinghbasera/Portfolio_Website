@@ -7,11 +7,10 @@ This portfolio presents Sanjay Singh Basera, a B.Tech Computer Science student a
 Sanjay is learning to turn programming problems into practical software. His current foundation includes Python, data structures and algorithms, and front-end development skills that are still developing. He works in a Linux-based environment and uses GitHub.
 
 ## Projects
-- Personal portfolio website: a responsive site for Sanjay’s education, learning progress, and social profiles. Built with Next.js, TypeScript, and SCSS, and published on GitHub Pages. Source: https://github.com/Sanjaysinghbasera/Portfolio_Website.
-- The supplied CV lists no other completed projects, clients, or professional roles.
+The Projects section is currently blank.
 
 ## Education
-- B.Tech in Computer Science, undergraduate, Nanhi Pari Seemant Engineering Institute, Pithoragarh, 2024–present; current CGPA 6.67 through the first two years.
+- B.Tech in Computer Science, undergraduate, Nanhi Pari Seemant Engineering Institute, Pithoragarh, 2024–present; status: Working on it.
 - Class XII, CBSE, Florence Pub Sch Nanak Matta Sahib US NGR UK, 2023; 65.80%.
 - Class X, CBSE, Kendriya Vidyalaya No. 1 Banbasa Cantt, Champawat (84014), 2021; 72.83%.
 
