@@ -605,3 +605,125 @@ img, svg { display: block; max-width: 100%; }
   .contact-channel { grid-template-columns: 25px minmax(0, 1fr) 20px; gap: 10px; }
   .contact__social-list { grid-template-columns: 1fr; }
 }
+
+
+.projects {
+  position: relative;
+  overflow: hidden;
+  background: #0f111a;
+}
+
+.projects__inner { position: relative; }
+.projects h2 { font-size: clamp(58px, 8vw, 108px); }
+.projects h2 em {
+  color: $rose;
+  font-family: "Iowan Old Style", "Baskerville", "Palatino Linotype", Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.095em;
+}
+.projects__intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(250px, 0.8fr);
+  align-items: end;
+  gap: clamp(32px, 7vw, 96px);
+  padding-top: 62px;
+}
+.projects__intro .eyebrow { margin-bottom: 24px; }
+.projects__intro > p { max-width: 430px; margin: 0 0 7px; color: #b4b5bf; font-size: 15px; line-height: 1.8; }
+.project-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(340px, 0.95fr);
+  min-height: 465px;
+  margin-top: clamp(56px, 8vw, 104px);
+  overflow: hidden;
+  border: 1px solid rgba(232, 232, 241, 0.12);
+  background: linear-gradient(118deg, rgba(23, 25, 37, 0.98), rgba(13, 15, 23, 0.94));
+}
+.project-card__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(28px, 5.2vw, 72px);
+}
+.project-card__content > .mono-label { color: $rose; font-size: 9px; }
+.project-card__content h3 { margin: 24px 0 0; color: $paper; font-size: clamp(32px, 4vw, 52px); font-weight: 470; letter-spacing: -0.065em; line-height: 1.05; }
+.project-card__content > p { max-width: 430px; margin: 20px 0 0; color: $muted; font-size: 14px; line-height: 1.8; }
+.project-card__stack { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 25px; }
+.project-card__stack span { padding: 6px 9px; border: 1px solid rgba(232, 232, 241, 0.12); color: #c4c4cd; font-family: $mono; font-size: 9px; letter-spacing: 0.04em; }
+.project-card__source { margin-top: 34px; }
+.project-card__art {
+  position: relative;
+  display: grid;
+  min-height: 465px;
+  place-items: center;
+  overflow: hidden;
+  perspective: 1100px;
+  isolation: isolate;
+  background: radial-gradient(ellipse at 52% 43%, rgba(84, 73, 103, 0.32), transparent 47%), linear-gradient(145deg, rgba(44, 48, 71, 0.24), transparent 62%);
+  touch-action: pan-y;
+}
+.project-card__art::before { position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(13, 15, 23, 0.65), transparent 35%); content: ""; }
+.project-card__chessboard {
+  position: absolute;
+  bottom: 3%;
+  left: 4%;
+  width: 92%;
+  aspect-ratio: 1.24;
+  transform: rotateX(66deg) rotateZ(-31deg);
+  transform-style: preserve-3d;
+  border: 1px solid rgba(224, 188, 179, 0.24);
+  background: conic-gradient(rgba(183, 157, 162, 0.22) 25%, rgba(17, 20, 31, 0.82) 0 50%, rgba(183, 157, 162, 0.22) 0 75%, rgba(17, 20, 31, 0.82) 0) 0 0 / 48px 48px;
+  opacity: 0.58;
+  mask-image: radial-gradient(ellipse at 50% 50%, #000 38%, transparent 76%);
+  box-shadow: 0 70px 65px rgba(0, 0, 0, 0.42);
+}
+.chess-piece__light { position: absolute; top: 12%; left: 23%; width: 55%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(208, 135, 131, 0.24), rgba(115, 126, 171, 0.1) 42%, transparent 70%); filter: blur(12px); }
+.chess-piece__float { position: relative; z-index: 1; display: grid; width: min(68%, 310px); place-items: center; transform-style: preserve-3d; }
+.chess-piece__model {
+  position: relative;
+  display: grid;
+  place-items: center;
+  color: #e8c4b6;
+  font-family: "DejaVu Sans", "Noto Sans Symbols 2", serif;
+  font-size: clamp(190px, 26vw, 320px);
+  line-height: 0.82;
+  text-shadow: 2px 0 #bd8e8b, 5px 3px #795a6e, 10px 10px 14px rgba(0, 0, 0, 0.68);
+  transform: perspective(1100px) rotateX(-7deg) rotateY(-17deg);
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+.chess-piece__model::after {
+  position: absolute;
+  bottom: -13px;
+  left: 50%;
+  width: 55%;
+  height: 14px;
+  border: 1px solid rgba(243, 194, 178, 0.6);
+  border-radius: 50%;
+  background: linear-gradient(90deg, #e4ac9e, #62495e 50%, #191b29);
+  box-shadow: 0 13px 22px rgba(0, 0, 0, 0.45);
+  content: "";
+  transform: translateX(-50%) rotateX(58deg);
+}
+.project-card__art-label { position: absolute; right: 22px; bottom: 20px; color: rgba(218, 218, 228, 0.58); font-family: $mono; font-size: 8px; letter-spacing: 0.14em; text-transform: uppercase; }
+.project-card__art-label i { padding-inline: 5px; color: $rose; font-style: normal; }
+
+@media (max-width: 760px) {
+  .projects__intro { grid-template-columns: 1fr; gap: 28px; }
+  .projects__intro > p { margin: 0; }
+  .project-card { grid-template-columns: 1fr; }
+  .project-card__art { grid-row: 1; min-height: 350px; }
+  .project-card__content { grid-row: 2; }
+  .chess-piece__float { width: min(55%, 250px); }
+}
+
+@media (max-width: 520px) {
+  .projects h2 { font-size: 52px; }
+  .projects__intro > p { font-size: 13px; }
+  .project-card__content { padding: 28px 22px 34px; }
+  .project-card__art { min-height: 300px; }
+  .chess-piece__float { width: min(62%, 220px); }
+}
