@@ -45,7 +45,7 @@ export const education = [
   {
     period: "2023",
     level: "Class XII · CBSE",
-    title: "Senior School Certificate Examination",
+    title: "Senior Secondary School Examination",
     institution: "Florence Pub Sch Nanak Matta Sahib US NGR UK",
     result: "65.80%",
   },
