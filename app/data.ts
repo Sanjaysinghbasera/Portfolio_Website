@@ -40,7 +40,7 @@ export const education = [
     title: "B.Tech in Computer Science",
     institution: "Nanhi Pari Seemant Engineering Institute",
     location: "Pithoragarh",
-    result: "CGPA 6.67 · through Year 2",
+    result: "Working on it",
   },
   {
     period: "2023",
