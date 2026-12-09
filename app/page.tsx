@@ -198,37 +198,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="projects section-space" id="projects" aria-labelledby="projects-title">
-          <div className="page-width projects__inner">
-            <SectionMarker number="04" label="PROJECTS" />
-            <div className="projects__intro">
-              <div>
-                <p className="eyebrow eyebrow--muted">Learning by building</p>
-                <h2 id="projects-title" data-reveal>Make ideas<br /><em>real.</em></h2>
-              </div>
-              <p data-reveal>Projects give me a place to put what I’m learning into practice. Here’s the personal portfolio I built to share my journey.</p>
-            </div>
-            <article className="project-card" aria-labelledby="portfolio-project-title">
-              <div className="project-card__content" data-reveal>
-                <span className="mono-label">01 / PERSONAL PROJECT</span>
-                <h3 id="portfolio-project-title">Personal portfolio</h3>
-                <p>A responsive website for my education, learning progress, and the places where I share my work. Published with GitHub Pages.</p>
-                <div className="project-card__stack" aria-label="Technologies used">
-                  <span>Next.js</span><span>TypeScript</span><span>SCSS</span><span>GitHub Pages</span>
-                </div>
-                <a className="text-link project-card__source" href="https://github.com/Sanjaysinghbasera/Portfolio_Website" target="_blank" rel="noreferrer">View source code <span aria-hidden="true">↗</span></a>
-              </div>
-              <div className="project-card__art" data-chess-stage data-reveal>
-                <div className="project-card__chessboard" aria-hidden="true" />
-                <div className="chess-piece__light" aria-hidden="true" />
-                <div className="chess-piece__float">
-                  <div className="chess-piece__model" data-chess-model role="img" aria-label="Three-dimensional chess knight">♞</div>
-                </div>
-                <span className="project-card__art-label" aria-hidden="true">A move at a time <i>·</i> KNIGHT</span>
-              </div>
-            </article>
-          </div>
-        </section>
+        <section className="projects section-space" id="projects" aria-label="Projects" />
         <section className="contact section-space page-width" id="contact" aria-labelledby="contact-title">
           <SectionMarker number="05" label="LEARNING & SOCIALS" />
           <div className="contact__main">
