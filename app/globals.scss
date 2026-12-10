@@ -412,11 +412,13 @@ img, svg { display: block; max-width: 100%; }
 .practice-step__state i { width: 5px; height: 5px; border-radius: 50%; background: $rose; }
 .practice-step--future .practice-step__state i { background: $blue; }
 .practice-step--course { display: flex; min-height: 390px; flex-direction: column; }
+.practice-step--course .practice-step__category { display: block; margin-bottom: 13px; }
 .practice-step--course p { max-width: none; }
+.practice-step--course .practice-step__details { margin-top: 15px; color: $quiet; font-size: 11px; line-height: 1.7; }
 .practice-step__course-link { color: inherit; transition: color 180ms ease; }
 .practice-step__course-link:hover { color: $rose; }
 .practice-step__course-link span { color: $rose; font-size: 0.85em; }
-.practice-step__course-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; padding-top: 22px; }
+.practice-step__course-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; padding-top: 34px; }
 .practice-step--course .practice-step__state { position: static; align-self: flex-start; margin-top: 16px; }
 
 .skill-area { margin-top: clamp(88px, 10vw, 138px); }
@@ -525,7 +527,7 @@ img, svg { display: block; max-width: 100%; }
   .practice-step__mark { position: absolute; top: 40px; right: 8px; }
   .practice-step__state { right: 0; bottom: 25px; }
   .practice-step--course { min-height: 0; }
-  .practice-step__course-tags { margin-top: 20px; padding-top: 0; }
+  .practice-step__course-tags { margin-top: 28px; padding-top: 0; }
   .practice-step--course .practice-step__state { position: static; margin-top: 16px; }
   .skill-row { grid-template-columns: 28px 1fr; gap: 8px 12px; padding-block: 15px; }
   .skill-row__number { grid-column: 1; grid-row: 1 / span 2; align-self: start; padding-top: 3px; }
