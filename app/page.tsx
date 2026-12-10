@@ -1,10 +1,9 @@
 import { contact, courseSkills, education, publicPath } from "./data";
 import { SiteHeader } from "./site-header";
 
-function SectionMarker({ number, label }: { number: string; label: string }) {
+function SectionMarker({ label }: { label: string }) {
   return (
     <div className="section-marker">
-      <span>{number}</span>
       <span className="section-marker__line" aria-hidden="true" />
       <span>{label}</span>
     </div>
@@ -99,7 +98,7 @@ export default function HomePage() {
         </div>
 
         <section className="story section-space page-width" id="story" aria-labelledby="story-title">
-          <SectionMarker number="01" label="THE PERSON" />
+          <SectionMarker label="THE PERSON" />
           <div className="story__grid">
             <h2 id="story-title" data-reveal>Curiosity is a<br /><em>good starting point.</em></h2>
             <div className="story__body" data-reveal>
@@ -118,7 +117,7 @@ export default function HomePage() {
 
         <section className="practice section-space" id="practice" aria-labelledby="practice-title">
           <div className="page-width">
-            <SectionMarker number="02" label="THE PRACTICE" />
+            <SectionMarker label="THE PRACTICE" />
             <div className="practice__intro">
               <div>
                 <p className="eyebrow eyebrow--muted">Learning by doing</p>
@@ -151,7 +150,7 @@ export default function HomePage() {
         </section>
 
         <section className="learning section-space page-width" id="learning" aria-labelledby="learning-title">
-          <SectionMarker number="00" label="THE LEARNING" />
+          <SectionMarker label="THE LEARNING" />
           <div className="learning__heading">
             <div>
               <p className="eyebrow eyebrow--muted">A foundation, in progress</p>
@@ -178,7 +177,7 @@ export default function HomePage() {
 
         <section className="projects section-space" id="projects" aria-label="Projects" />
         <section className="contact section-space page-width" id="contact" aria-labelledby="contact-title">
-          <SectionMarker number="05" label="LEARNING & SOCIALS" />
+          <SectionMarker label="LEARNING & SOCIALS" />
           <div className="contact__main">
             <div className="contact__intro" data-reveal>
               <p className="eyebrow eyebrow--muted">Email, LinkedIn & social profiles</p>
