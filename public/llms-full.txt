@@ -1,17 +1,23 @@
 # Sanjay Singh Basera — Portfolio
 
 ## Overview
-This portfolio presents Sanjay Singh Basera, a B.Tech Computer Science student and fresher based in Khatima, Uttarakhand, India. Its theme is “Still Becoming”: a factual account of a developing technical practice, rather than a claim of a finished career.
+This portfolio presents Sanjay Singh Basera, a B.Tech Computer Science and Engineering student based in Khatima, Uttarakhand, India. Its theme is “Still Becoming”: a factual account of a developing technical practice, rather than a claim of a finished career.
 
 ## Current direction
 Sanjay is learning to turn programming problems into practical software. His current foundation includes Python, data structures and algorithms, and front-end development skills that are still developing. He works in a Linux-based environment and uses GitHub.
+
+
+## Completed coursework
+- [CampusX DSA for AI](https://learnwith.campusx.in/courses/DSA-69527ab734c0815fe15a08d9): Python, complexity analysis, data structures, algorithms, and problem solving across arrays, strings, linked lists, stacks, queues, recursion, hashing, trees, graphs, searching, and sorting.
+- [CampusX Data Science Mentorship Program 1.0](https://learnwith.campusx.in/courses/CampusX-Data-Science-Mentorship-Program-637339afe4b0615a1bbed390): Python, NumPy, Pandas, SQL, data preparation, EDA, statistics, visualization, and machine learning foundations.
+- [CampusX Data Science Mentorship Program 2.0](https://learnwith.campusx.in/courses/Data-Science-Mentorship-Program-DSMP-20-653f50d1e4b0d2eae855480a): applied ML workflows, feature engineering, evaluation, model tuning, case studies, and deployment concepts.
 
 ## Projects
 The Projects section is currently blank.
 
 ## Education
 - B.Tech in Computer Science and Engineering, undergraduate, Nanhi Pari Seemant Engineering Institute, Pithoragarh, 2024–present; status: Working on it.
-- Class XII, CBSE, Florence Pub Sch Nanak Matta Sahib US NGR UK, 2023; 65.80%.
+- Class XII, CBSE, Florence Pub Sch Nanak Matta Sahib US NGR UK, 2023; Senior Secondary School Examination, 65.80%.
 - Class X, CBSE, Kendriya Vidyalaya No. 1 Banbasa Cantt, Champawat (84014), 2021; 72.83%.
 
 ## Contact
