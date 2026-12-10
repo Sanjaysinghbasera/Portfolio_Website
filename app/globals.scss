@@ -417,6 +417,9 @@ img, svg { display: block; max-width: 100%; }
 .skill-row { display: grid; grid-template-columns: 44px minmax(180px, 0.75fr) minmax(220px, 1fr) minmax(190px, 0.8fr); align-items: center; gap: 20px; min-height: 78px; border-bottom: 1px solid $line; }
 .skill-row__number { color: $rose; }
 .skill-row h3 { margin: 0; color: #dedce1; font-size: 14px; font-weight: 450; }
+.skill-row__course-link { transition: color 180ms ease; }
+.skill-row__course-link:hover { color: $rose; }
+.skill-row__course-link span { color: $rose; font-size: 0.85em; }
 .skill-row__items { display: flex; flex-wrap: wrap; gap: 7px; }
 .skill-tag { display: inline-flex; padding: 5px 9px; border: 1px solid $line; color: #c4c4cd; font-size: 10px; }
 .skill-row p { margin: 0; color: $quiet; font-size: 11px; line-height: 1.5; }
