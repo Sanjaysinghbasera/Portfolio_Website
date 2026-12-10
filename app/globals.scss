@@ -115,6 +115,7 @@ img, svg { display: block; max-width: 100%; }
 .hero__base,
 .hero__coordinates,
 .practice-step__number,
+.practice-step__category,
 .practice-step__state,
 .skill-row__number,
 .education-row__period,
@@ -398,7 +399,7 @@ img, svg { display: block; max-width: 100%; }
 
 .practice-step { position: relative; min-height: 300px; padding: 24px 28px 24px 0; }
 .practice-step + .practice-step { padding-left: 28px; border-left: 1px solid $line; }
-.practice-step__number { color: $quiet; text-transform: uppercase; }
+.practice-step__number, .practice-step__category { color: $quiet; text-transform: uppercase; }
 .practice-step__mark { display: block; min-height: 83px; padding-top: 19px; color: $blue; font-family: $mono; font-size: 38px; letter-spacing: -0.1em; }
 .practice-step__mark--lines { padding-top: 25px; }
 .practice-step__mark--lines i { display: block; width: 35px; height: 1px; margin-bottom: 8px; background: $blue; opacity: 0.86; }
