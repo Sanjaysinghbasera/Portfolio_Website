@@ -127,34 +127,28 @@ export default function HomePage() {
               <p className="practice__statement" data-reveal>I learn by building useful work. This portfolio is my first project—an evolving place to share my skills, progress, and future work.</p>
             </div>
 
-            <div className="practice-path" aria-label="Current learning path">
-              <article className="practice-step" data-reveal>
-                <span className="practice-step__number">01 / FOUNDATION</span>
-                <span className="practice-step__mark">{`{ }`}</span>
-                <h3>Understand the<br />building blocks.</h3>
-                <p>Python, data structures and algorithms.</p>
-                <span className="practice-step__state"><i /> Current foundation</span>
-              </article>
-              <article className="practice-step" data-reveal>
-                <span className="practice-step__number">02 / EXPLORATION</span>
-                <span className="practice-step__mark practice-step__mark--lines"><i /><i /><i /></span>
-                <h3>Shape the<br />interface.</h3>
-                <p>Developing front-end skills through continued learning.</p>
-                <span className="practice-step__state"><i /> In development</span>
-              </article>
-              <article className="practice-step practice-step--future" data-reveal>
-                <span className="practice-step__number">03 / APPLICATION</span>
-                <span className="practice-step__mark practice-step__mark--arrow">↗</span>
-                <h3>Make it<br />useful.</h3>
-                <p>Building practical project experience for the next step.</p>
-                <span className="practice-step__state"><i /> Next horizon</span>
-              </article>
+            <div className="practice-path" aria-label="Completed CampusX course skills">
+              {skillGroups.map((group) => (
+                <article className="practice-step practice-step--course" key={group.number} data-reveal>
+                  <span className="practice-step__number">{group.number} / CAMPUSX COURSE</span>
+                  <h3>
+                    <a className="practice-step__course-link" href={group.courseUrl} target="_blank" rel="noreferrer">
+                      {group.title}<span aria-hidden="true"> ↗</span>
+                    </a>
+                  </h3>
+                  <p>{group.summary}</p>
+                  <div className="practice-step__course-tags" aria-label={`Topics covered in ${group.title}`}>
+                    {group.items.map((item) => <span className="skill-tag" key={item}>{item}</span>)}
+                  </div>
+                  <span className="practice-step__state"><i /> Completed</span>
+                </article>
+              ))}
             </div>
 
             <div className="skill-area">
               <div className="skill-area__heading" data-reveal>
                 <span className="mono-label">SKILLS & COMPLETED COURSEWORK</span>
-                <span className="skill-area__note">Core toolkit and completed CampusX courses.</span>
+                <span className="skill-area__note">Courses 05–07 · skills and covered topics.</span>
               </div>
               <div className="skill-list">
                 {skillGroups.map((group) => (
@@ -170,7 +164,10 @@ export default function HomePage() {
                     <div className="skill-row__items">
                       {group.items.map((item) => <span className="skill-tag" key={item}>{item}</span>)}
                     </div>
-                    <p>{group.note}</p>
+                    <p className="skill-row__description">
+                      <span className="skill-row__completion">{group.note}</span>
+                      <span className="skill-row__detail">{group.details}</span>
+                    </p>
                   </article>
                 ))}
               </div>
