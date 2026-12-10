@@ -1,4 +1,4 @@
-import { contact, education, publicPath, skillGroups } from "./data";
+import { contact, courseSkills, education, publicPath } from "./data";
 import { SiteHeader } from "./site-header";
 
 function SectionMarker({ number, label }: { number: string; label: string }) {
@@ -128,9 +128,9 @@ export default function HomePage() {
             </div>
 
             <div className="practice-path" aria-label="Completed CampusX course skills">
-              {skillGroups.map((group) => (
-                <article className="practice-step practice-step--course" key={group.number} data-reveal>
-                  <span className="practice-step__number">{group.number} / CAMPUSX COURSE</span>
+              {courseSkills.map((group) => (
+                <article className="practice-step practice-step--course" key={group.courseUrl} data-reveal>
+                  <span className="practice-step__category">CAMPUSX COURSE</span>
                   <h3>
                     <a className="practice-step__course-link" href={group.courseUrl} target="_blank" rel="noreferrer">
                       {group.title}<span aria-hidden="true"> ↗</span>
@@ -145,33 +145,7 @@ export default function HomePage() {
               ))}
             </div>
 
-            <div className="skill-area">
-              <div className="skill-area__heading" data-reveal>
-                <span className="mono-label">SKILLS & COMPLETED COURSEWORK</span>
-                <span className="skill-area__note">Courses 05–07 · skills and covered topics.</span>
-              </div>
-              <div className="skill-list">
-                {skillGroups.map((group) => (
-                  <article className="skill-row" key={group.number} data-reveal>
-                    <span className="skill-row__number">{group.number}</span>
-                    <h3>
-                      {group.courseUrl ? (
-                        <a className="skill-row__course-link" href={group.courseUrl} target="_blank" rel="noreferrer">
-                          {group.title}<span aria-hidden="true"> ↗</span>
-                        </a>
-                      ) : group.title}
-                    </h3>
-                    <div className="skill-row__items">
-                      {group.items.map((item) => <span className="skill-tag" key={item}>{item}</span>)}
-                    </div>
-                    <p className="skill-row__description">
-                      <span className="skill-row__completion">{group.note}</span>
-                      <span className="skill-row__detail">{group.details}</span>
-                    </p>
-                  </article>
-                ))}
-              </div>
-            </div>
+
           </div>
         </section>
 
