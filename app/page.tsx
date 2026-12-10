@@ -137,6 +137,7 @@ export default function HomePage() {
                     </a>
                   </h3>
                   <p>{group.summary}</p>
+                  <p className="practice-step__details">{group.details}</p>
                   <div className="practice-step__course-tags" aria-label={`Topics covered in ${group.title}`}>
                     {group.items.map((item) => <span className="skill-tag" key={item}>{item}</span>)}
                   </div>
