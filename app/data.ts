@@ -6,7 +6,15 @@ export const navigation = [
   { label: "Contact", href: "#contact", index: "05" },
 ];
 
-export const skillGroups = [
+type SkillGroup = {
+  number: string;
+  title: string;
+  items: string[];
+  note: string;
+  courseUrl?: string;
+};
+
+export const skillGroups: SkillGroup[] = [
   {
     number: "01",
     title: "Programming",
@@ -31,6 +39,27 @@ export const skillGroups = [
     items: ["Linux", "GitHub"],
     note: "The working environment used for learning and building.",
   },
+  {
+    number: "05",
+    title: "DSA for AI · CampusX",
+    courseUrl: "https://learnwith.campusx.in/courses/DSA-69527ab734c0815fe15a08d9",
+    items: ["Python", "Complexity analysis", "Data structures", "Algorithms", "Problem solving"],
+    note: "Completed course · Arrays, strings, linked lists, stacks, queues, recursion, hashing, trees, graphs, searching, and sorting.",
+  },
+  {
+    number: "06",
+    title: "Data Science Mentorship Program · 1.0",
+    courseUrl: "https://learnwith.campusx.in/courses/CampusX-Data-Science-Mentorship-Program-637339afe4b0615a1bbed390",
+    items: ["Python", "NumPy", "Pandas", "SQL", "EDA", "Statistics", "Visualization", "Machine learning"],
+    note: "Completed course · Data preparation, analysis, visualization, model metrics, and foundational end-to-end case studies.",
+  },
+  {
+    number: "07",
+    title: "Data Science Mentorship Program · 2.0",
+    courseUrl: "https://learnwith.campusx.in/courses/Data-Science-Mentorship-Program-DSMP-20-653f50d1e4b0d2eae855480a",
+    items: ["Pandas", "Scikit-learn", "Feature engineering", "Model evaluation", "Case studies", "Deployment"],
+    note: "Completed course · Applied machine learning workflows, model tuning, practical case studies, and deployment concepts.",
+  },
 ];
 
 export const education = [
@@ -45,7 +74,7 @@ export const education = [
   {
     period: "2023",
     level: "Class XII · CBSE",
-    title: "Senior School Certificate Examination",
+    title: "Senior Secondary School Examination",
     institution: "Florence Pub Sch Nanak Matta Sahib US NGR UK",
     result: "65.80%",
   },
