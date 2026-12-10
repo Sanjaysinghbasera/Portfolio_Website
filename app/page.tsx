@@ -153,14 +153,20 @@ export default function HomePage() {
 
             <div className="skill-area">
               <div className="skill-area__heading" data-reveal>
-                <span className="mono-label">CURRENT TOOLKIT</span>
-                <span className="skill-area__note">Skills in progress are marked clearly.</span>
+                <span className="mono-label">SKILLS & COMPLETED COURSEWORK</span>
+                <span className="skill-area__note">Core toolkit and completed CampusX courses.</span>
               </div>
               <div className="skill-list">
                 {skillGroups.map((group) => (
                   <article className="skill-row" key={group.number} data-reveal>
                     <span className="skill-row__number">{group.number}</span>
-                    <h3>{group.title}</h3>
+                    <h3>
+                      {group.courseUrl ? (
+                        <a className="skill-row__course-link" href={group.courseUrl} target="_blank" rel="noreferrer">
+                          {group.title}<span aria-hidden="true"> ↗</span>
+                        </a>
+                      ) : group.title}
+                    </h3>
                     <div className="skill-row__items">
                       {group.items.map((item) => <span className="skill-tag" key={item}>{item}</span>)}
                     </div>
