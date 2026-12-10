@@ -1,9 +1,10 @@
 import { contact, courseSkills, education, publicPath } from "./data";
 import { SiteHeader } from "./site-header";
 
-function SectionMarker({ label }: { label: string }) {
+function SectionMarker({ number, label }: { number: string; label: string }) {
   return (
     <div className="section-marker">
+      <span>{number}</span>
       <span className="section-marker__line" aria-hidden="true" />
       <span>{label}</span>
     </div>
@@ -58,6 +59,63 @@ function OrbitalArtwork() {
   );
 }
 
+function ChessKnightArtwork() {
+  return (
+    <div className="project-card__art" data-chess-stage data-reveal>
+      <div className="project-card__chessboard" aria-hidden="true" />
+      <div className="chess-piece__light" aria-hidden="true" />
+      <div className="chess-piece__float">
+        <div className="chess-piece__model" data-chess-model>
+          <svg className="chess-piece__svg" viewBox="0 0 300 380" fill="none" role="img" aria-labelledby="chess-knight-title">
+            <title id="chess-knight-title">A three-dimensional chess knight</title>
+            <defs>
+              <linearGradient id="knight-shell" x1="74" y1="65" x2="226" y2="281" gradientUnits="userSpaceOnUse">
+                <stop stopColor="#F1D4C6" />
+                <stop offset=".2" stopColor="#CF8C83" />
+                <stop offset=".52" stopColor="#72516A" />
+                <stop offset=".8" stopColor="#313346" />
+                <stop offset="1" stopColor="#181B27" />
+              </linearGradient>
+              <linearGradient id="knight-side" x1="88" y1="116" x2="232" y2="281" gradientUnits="userSpaceOnUse">
+                <stop stopColor="#333044" />
+                <stop offset=".55" stopColor="#171925" />
+                <stop offset="1" stopColor="#090B11" />
+              </linearGradient>
+              <linearGradient id="knight-edge" x1="95" y1="41" x2="213" y2="257" gradientUnits="userSpaceOnUse">
+                <stop stopColor="#FFE5D5" stopOpacity=".92" />
+                <stop offset=".45" stopColor="#E7A59C" stopOpacity=".42" />
+                <stop offset="1" stopColor="#98A8D8" stopOpacity=".1" />
+              </linearGradient>
+              <linearGradient id="knight-base" x1="78" y1="298" x2="223" y2="347" gradientUnits="userSpaceOnUse">
+                <stop stopColor="#EAB6A7" />
+                <stop offset=".24" stopColor="#75546A" />
+                <stop offset=".72" stopColor="#242738" />
+                <stop offset="1" stopColor="#11131C" />
+              </linearGradient>
+              <filter id="knight-shadow" x="23" y="272" width="255" height="102" colorInterpolationFilters="sRGB" filterUnits="userSpaceOnUse">
+                <feGaussianBlur stdDeviation="13" />
+              </filter>
+            </defs>
+            <ellipse cx="151" cy="335" rx="83" ry="19" fill="#020309" fillOpacity=".68" filter="url(#knight-shadow)" />
+            <path d="M78 306c8-8 32-14 72-14 40 0 64 6 72 14l-10 31c-13 9-36 14-62 14s-49-5-62-14l-10-31Z" fill="url(#knight-base)" stroke="url(#knight-edge)" strokeOpacity=".5" />
+            <ellipse cx="150" cy="306" rx="72" ry="16" fill="#252536" stroke="#EAB6A7" strokeOpacity=".55" />
+            <ellipse cx="150" cy="305" rx="59" ry="10" fill="#171A26" stroke="#A87A84" strokeOpacity=".45" />
+            <path d="M96 292c12-14 16-31 10-47-4-10-14-21-28-32-18-14-21-34-7-51l27-31-7-29 36-62 22 39c24-9 49 0 62 20 13 20 10 42-3 59l30 19-28 17c-18 11-29 29-31 51l-3 47H96Z" transform="translate(9 8)" fill="url(#knight-side)" />
+            <path d="M96 292c12-14 16-31 10-47-4-10-14-21-28-32-18-14-21-34-7-51l27-31-7-29 36-62 22 39c24-9 49 0 62 20 13 20 10 42-3 59l30 19-28 17c-18 11-29 29-31 51l-3 47H96Z" fill="url(#knight-shell)" stroke="url(#knight-edge)" strokeWidth="1.6" />
+            <path d="m109 130 28-49 14 31-18 30m12-69-1 31c20-8 37-4 49 8 10 10 14 23 12 37l24 14-20 12c-17 10-28 25-33 44" stroke="#FFE0D1" strokeOpacity=".46" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M171 130c13-10 28-10 40-2 8 5 13 13 15 23l16 11-18 9c-9 5-17 11-23 18" fill="#E4A59B" fillOpacity=".24" />
+            <circle cx="204" cy="122" r="4.2" fill="#FBE0CF" />
+            <circle cx="204" cy="122" r="1.8" fill="#202331" />
+            <path d="M195 138c8 4 16 4 23 0" stroke="#F3C6B7" strokeOpacity=".68" strokeWidth="2" strokeLinecap="round" />
+            <path d="M91 310c20 10 53 14 85 11m-86-3 4 12m111-13-4 12" stroke="#F5C6B5" strokeOpacity=".58" strokeWidth="2" strokeLinecap="round" />
+          </svg>
+        </div>
+      </div>
+      <span className="project-card__art-label" aria-hidden="true">A move at a time <i>·</i> KNIGHT</span>
+    </div>
+  );
+}
+
 export default function HomePage() {
   return (
     <>
@@ -93,12 +151,13 @@ export default function HomePage() {
 
         <div className="chapter-ribbon" aria-hidden="true">
           <div className="chapter-ribbon__track">
-            <span>LEARN WITH INTENT</span><b>✳</b><span>BUILD WITH CARE</span><b>✳</b><span>STAY IN MOTION</span><b>✳</b><span>LEARN WITH INTENT</span><b>✳</b><span>BUILD WITH CARE</span><b>✳</b>
+            <span>LEARN WITH INTENT</span><b>✳</b><span>BUILD WITH CARE</span><b>✳</b><span>STAY IN MOTION</span><b>✳</b>
+            <span>LEARN WITH INTENT</span><b>✳</b><span>BUILD WITH CARE</span><b>✳</b><span>STAY IN MOTION</span><b>✳</b>
           </div>
         </div>
 
         <section className="story section-space page-width" id="story" aria-labelledby="story-title">
-          <SectionMarker label="THE PERSON" />
+          <SectionMarker number="01" label="THE PERSON" />
           <div className="story__grid">
             <h2 id="story-title" data-reveal>Curiosity is a<br /><em>good starting point.</em></h2>
             <div className="story__body" data-reveal>
@@ -117,13 +176,13 @@ export default function HomePage() {
 
         <section className="practice section-space" id="practice" aria-labelledby="practice-title">
           <div className="page-width">
-            <SectionMarker label="THE PRACTICE" />
+            <SectionMarker number="02" label="THE PRACTICE" />
             <div className="practice__intro">
               <div>
                 <p className="eyebrow eyebrow--muted">Learning by doing</p>
                 <h2 id="practice-title" data-reveal>Build the<br /><em>next proof.</em></h2>
               </div>
-              <p className="practice__statement" data-reveal>I learn by building useful work. This portfolio is my first project—an evolving place to share my skills, progress, and future work.</p>
+              <p className="practice__statement" data-reveal>The practical project portfolio is in progress. I’m developing the experience to show my fundamentals in real, useful work—and I’ll add projects here when they’re ready to stand on their own.</p>
             </div>
 
             <div className="practice-path" aria-label="Completed CampusX course skills">
@@ -145,12 +204,11 @@ export default function HomePage() {
               ))}
             </div>
 
-
           </div>
         </section>
 
         <section className="learning section-space page-width" id="learning" aria-labelledby="learning-title">
-          <SectionMarker label="THE LEARNING" />
+          <SectionMarker number="03" label="THE LEARNING" />
           <div className="learning__heading">
             <div>
               <p className="eyebrow eyebrow--muted">A foundation, in progress</p>
@@ -175,9 +233,33 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="projects section-space" id="projects" aria-label="Projects" />
+        <section className="projects section-space" id="projects" aria-labelledby="projects-title">
+          <div className="page-width projects__inner">
+            <SectionMarker number="04" label="PROJECTS" />
+            <div className="projects__intro">
+              <div>
+                <p className="eyebrow eyebrow--muted">Learning by building</p>
+                <h2 id="projects-title" data-reveal>Make ideas<br /><em>real.</em></h2>
+              </div>
+              <p data-reveal>Projects give me a place to put what I’m learning into practice. Here’s the personal portfolio I built to share my journey.</p>
+            </div>
+            <article className="project-card" aria-labelledby="portfolio-project-title">
+              <div className="project-card__content" data-reveal>
+                <span className="mono-label">01 / PERSONAL PROJECT</span>
+                <h3 id="portfolio-project-title">Personal portfolio</h3>
+                <p>A responsive website for my education, learning progress, and the places where I share my work. Published with GitHub Pages.</p>
+                <div className="project-card__stack" aria-label="Technologies used">
+                  <span>Next.js</span><span>TypeScript</span><span>SCSS</span><span>GitHub Pages</span>
+                </div>
+                <a className="text-link project-card__source" href="https://github.com/Sanjaysinghbasera/Portfolio_Website" target="_blank" rel="noreferrer">View source code <span aria-hidden="true">↗</span></a>
+              </div>
+              <ChessKnightArtwork />
+            </article>
+          </div>
+        </section>
+
         <section className="contact section-space page-width" id="contact" aria-labelledby="contact-title">
-          <SectionMarker label="LEARNING & SOCIALS" />
+          <SectionMarker number="05" label="LEARNING & SOCIALS" />
           <div className="contact__main">
             <div className="contact__intro" data-reveal>
               <p className="eyebrow eyebrow--muted">Email, LinkedIn & social profiles</p>

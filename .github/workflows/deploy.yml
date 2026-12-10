@@ -42,7 +42,7 @@ jobs:
           echo "NEXT_PUBLIC_SITE_URL=${SITE_PUBLIC_URL}" >> "$GITHUB_ENV"
 
       - name: Install project packages
-        run: npm install
+        run: npm ci
 
       - name: Build the static website
         run: npm run build

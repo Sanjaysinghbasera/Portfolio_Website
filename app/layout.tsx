@@ -3,7 +3,6 @@ import type { ReactNode } from "react";
 import "lenis/dist/lenis.css";
 import "./globals.scss";
 import { PortfolioMotion } from "./portfolio-motion";
-import { publicPath } from "./data";
 
 const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/+$/, "");
 
@@ -18,13 +17,11 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     siteName: "Sanjay Singh Basera",
-    images: [{ url: publicPath("/opengraph-image"), width: 1200, height: 630, alt: "Sanjay Singh Basera — Still Becoming" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Sanjay Singh Basera — Still Becoming",
     description: "A human story, still in progress.",
-    images: [publicPath("/opengraph-image")],
   },
   robots: { index: true, follow: true },
 };

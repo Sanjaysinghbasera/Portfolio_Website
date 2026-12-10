@@ -14,7 +14,8 @@
   - [CampusX DSA for AI](https://learnwith.campusx.in/courses/DSA-69527ab734c0815fe15a08d9): Python, complexity analysis, data structures, algorithms, and problem solving.
   - [CampusX Data Science Mentorship Program 1.0](https://learnwith.campusx.in/courses/CampusX-Data-Science-Mentorship-Program-637339afe4b0615a1bbed390): Python, NumPy, Pandas, SQL, data preparation, EDA, statistics, visualization, and machine learning foundations.
   - [CampusX Data Science Mentorship Program 2.0](https://learnwith.campusx.in/courses/Data-Science-Mentorship-Program-DSMP-20-653f50d1e4b0d2eae855480a): applied ML workflows, feature engineering, evaluation, case studies, and deployment concepts.
-- Projects: The Projects section is currently blank.
+- Projects:
+  - [Personal portfolio](https://github.com/Sanjaysinghbasera/Portfolio_Website): Responsive Next.js, TypeScript, and SCSS portfolio published with GitHub Pages.
 - Contact: iamsanjaybasera@gmail.com.
 - LinkedIn: https://www.linkedin.com/in/itzsanjaybasera
 - GitHub: https://github.com/Sanjaysinghbasera

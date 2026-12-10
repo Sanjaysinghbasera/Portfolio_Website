@@ -1,11 +1,10 @@
 export const navigation = [
   { label: "Story", href: "#story", index: "01" },
   { label: "Practice", href: "#practice", index: "02" },
-  { label: "Learning", href: "#learning", index: "00" },
+  { label: "Learning", href: "#learning", index: "03" },
   { label: "Projects", href: "#projects", index: "04" },
   { label: "Contact", href: "#contact", index: "05" },
 ];
-
 
 type CourseSkill = {
   title: string;
@@ -14,7 +13,6 @@ type CourseSkill = {
   courseUrl: string;
   details: string;
 };
-
 
 export const courseSkills: CourseSkill[] = [
   {
@@ -40,7 +38,6 @@ export const courseSkills: CourseSkill[] = [
   },
 ];
 
-
 export const education = [
   {
     period: "2024 — Present",
@@ -65,7 +62,6 @@ export const education = [
     result: "72.83%",
   },
 ];
-
 
 export const contact = {
   name: "Sanjay Singh Basera",
