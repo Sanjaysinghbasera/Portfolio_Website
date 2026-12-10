@@ -9,7 +9,11 @@
 
 ## Verified profile
 - B.Tech in Computer Science and Engineering, undergraduate, 2024–present, Nanhi Pari Seemant Engineering Institute, Pithoragarh.
-- Skills listed in the supplied CV: Python; data structures and algorithms; developing front-end skills; GitHub; Linux.
+- Skills: Python; data structures and algorithms; developing front-end skills; GitHub; Linux; SQL; data analysis; exploratory data analysis; visualization; machine learning fundamentals; feature engineering; model evaluation.
+- Completed coursework:
+  - [CampusX DSA for AI](https://learnwith.campusx.in/courses/DSA-69527ab734c0815fe15a08d9): Python, complexity analysis, data structures, algorithms, and problem solving.
+  - [CampusX Data Science Mentorship Program 1.0](https://learnwith.campusx.in/courses/CampusX-Data-Science-Mentorship-Program-637339afe4b0615a1bbed390): Python, NumPy, Pandas, SQL, data preparation, EDA, statistics, visualization, and machine learning foundations.
+  - [CampusX Data Science Mentorship Program 2.0](https://learnwith.campusx.in/courses/Data-Science-Mentorship-Program-DSMP-20-653f50d1e4b0d2eae855480a): applied ML workflows, feature engineering, evaluation, case studies, and deployment concepts.
 - Projects: The Projects section is currently blank.
 - Contact: iamsanjaybasera@gmail.com.
 - LinkedIn: https://www.linkedin.com/in/itzsanjaybasera
