@@ -410,6 +410,13 @@ img, svg { display: block; max-width: 100%; }
 .practice-step__state { position: absolute; right: 12px; bottom: 28px; display: flex; align-items: center; gap: 8px; color: #999ba8; font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; }
 .practice-step__state i { width: 5px; height: 5px; border-radius: 50%; background: $rose; }
 .practice-step--future .practice-step__state i { background: $blue; }
+.practice-step--course { display: flex; min-height: 390px; flex-direction: column; }
+.practice-step--course p { max-width: none; }
+.practice-step__course-link { color: inherit; transition: color 180ms ease; }
+.practice-step__course-link:hover { color: $rose; }
+.practice-step__course-link span { color: $rose; font-size: 0.85em; }
+.practice-step__course-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; padding-top: 22px; }
+.practice-step--course .practice-step__state { position: static; align-self: flex-start; margin-top: 16px; }
 
 .skill-area { margin-top: clamp(88px, 10vw, 138px); }
 .skill-area__heading { display: flex; align-items: baseline; justify-content: space-between; padding-bottom: 15px; border-bottom: 1px solid $line-strong; }
@@ -423,6 +430,9 @@ img, svg { display: block; max-width: 100%; }
 .skill-row__items { display: flex; flex-wrap: wrap; gap: 7px; }
 .skill-tag { display: inline-flex; padding: 5px 9px; border: 1px solid $line; color: #c4c4cd; font-size: 10px; }
 .skill-row p { margin: 0; color: $quiet; font-size: 11px; line-height: 1.5; }
+.skill-row__description { display: flex; flex-direction: column; gap: 7px; }
+.skill-row__completion { color: $muted; font-family: $mono; font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; }
+.skill-row__detail { color: $quiet; line-height: 1.6; }
 
 .learning { position: relative; }
 .learning__heading { display: flex; align-items: end; justify-content: space-between; gap: 44px; padding-top: 56px; }
@@ -513,6 +523,9 @@ img, svg { display: block; max-width: 100%; }
   .practice-step + .practice-step { border-top: 1px solid $line; }
   .practice-step__mark { position: absolute; top: 40px; right: 8px; }
   .practice-step__state { right: 0; bottom: 25px; }
+  .practice-step--course { min-height: 0; }
+  .practice-step__course-tags { margin-top: 20px; padding-top: 0; }
+  .practice-step--course .practice-step__state { position: static; margin-top: 16px; }
   .skill-row { grid-template-columns: 28px 1fr; gap: 8px 12px; padding-block: 15px; }
   .skill-row__number { grid-column: 1; grid-row: 1 / span 2; align-self: start; padding-top: 3px; }
   .skill-row h3 { grid-column: 2; }
