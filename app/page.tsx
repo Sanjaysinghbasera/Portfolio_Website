@@ -117,6 +117,10 @@ function ChessKnightArtwork() {
 }
 
 export default function HomePage() {
+  const nameParts = contact.name.trim().split(/\s+/);
+  const givenName = nameParts[0] ?? contact.name;
+  const familyName = nameParts.slice(1).join(" ");
+
   return (
     <>
       <a className="skip-link" href="#main">Skip to content</a>
@@ -126,8 +130,18 @@ export default function HomePage() {
         <section className="hero page-width" id="top" aria-labelledby="hero-title">
           <div className="hero__copy">
             <p className="eyebrow"><span className="eyebrow__dot" /> A human story, still in progress</p>
-            <p className="hero__name">{contact.name}</p>
-            <h1 id="hero-title">Still<br /><em>becoming.</em></h1>
+            <h1 id="hero-title" className="hero__name">
+              {givenName}
+              {familyName ? (
+                <>
+                  <br />
+                  <em>{familyName}</em>
+                </>
+              ) : null}
+            </h1>
+            <p className="hero__motto">
+              Still <em>becoming.</em>
+            </p>
             <p className="hero__summary">
               A Computer Science student learning to turn problems into practical software—grounded in Python, data structures, and an expanding front-end practice.
             </p>

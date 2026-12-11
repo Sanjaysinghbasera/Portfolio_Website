@@ -22,12 +22,13 @@ export default function OpenGraphImage() {
         <div style={{ position: "absolute", width: 444, height: 258, borderRadius: "50%", right: -90, top: 180, border: "1px solid rgba(228,166,156,.45)", transform: "rotate(-28deg)" }} />
         <div style={{ position: "relative", display: "flex", flexDirection: "column", justifyContent: "space-between", width: "100%" }}>
           <div style={{ display: "flex", justifyContent: "space-between", fontSize: 17, letterSpacing: 4, color: "#a3a3ad" }}>
-            <span>SANJAY SINGH BASERA</span><span>PORTFOLIO · 2026</span>
+            <span>PORTFOLIO · 2026</span><span>KHATIMA · INDIA</span>
           </div>
           <div style={{ display: "flex", flexDirection: "column" }}>
-            <span style={{ fontSize: 24, letterSpacing: 3, color: "#c5c2c8", marginBottom: 14 }}>A HUMAN STORY, STILL IN PROGRESS</span>
-            <span style={{ fontSize: 112, lineHeight: 0.96, letterSpacing: -7, fontWeight: 700 }}>Still becoming.</span>
-            <span style={{ fontSize: 25, color: "#c5c2c8", marginTop: 25 }}>Computer Science · Python · Problem solving</span>
+            <span style={{ fontSize: 22, letterSpacing: 3, color: "#c98a8d", marginBottom: 16 }}>A HUMAN STORY, STILL IN PROGRESS</span>
+            <span style={{ fontSize: 78, lineHeight: 0.98, letterSpacing: -3, fontWeight: 700, color: "#f3f1ec" }}>Sanjay Singh Basera</span>
+            <span style={{ fontSize: 34, lineHeight: 1.2, color: "#d88c8e", fontStyle: "italic", marginTop: 14 }}>Still becoming.</span>
+            <span style={{ fontSize: 24, color: "#c5c2c8", marginTop: 24 }}>Computer Science · Python · Problem solving</span>
           </div>
           <div style={{ display: "flex", alignItems: "center", gap: 18, fontSize: 18, letterSpacing: 3, color: "#c98a8d" }}>
             <span>LEARN WITH INTENT</span>

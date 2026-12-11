@@ -105,11 +105,15 @@ img, svg { display: block; max-width: 100%; }
   display: flex;
   flex-direction: column;
   width: fit-content;
-  font-size: 13px;
-  font-weight: 620;
-  letter-spacing: 0.01em;
-  line-height: 1.3;
+  color: $paper;
+  font-size: clamp(16px, 1.35vw, 20px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  transition: color 180ms ease;
 }
+
+.site-header__name:hover { color: $rose; }
 
 .site-header__name span,
 .mono-label,
@@ -131,7 +135,7 @@ img, svg { display: block; max-width: 100%; }
   line-height: 1.5;
 }
 
-.site-header__name span { margin-top: 4px; color: $quiet; font-size: 9px; letter-spacing: 0.14em; }
+.site-header__name span { margin-top: 4px; color: $muted; font-size: 9px; letter-spacing: 0.14em; }
 
 .site-nav { display: flex; align-items: center; gap: clamp(18px, 2.5vw, 36px); }
 
@@ -175,11 +179,43 @@ img, svg { display: block; max-width: 100%; }
 .eyebrow__dot { width: 6px; height: 6px; border-radius: 50%; background: $rose; box-shadow: 0 0 15px rgba(216, 140, 142, 0.7); }
 .eyebrow--muted { color: $muted; }
 
-.hero__name {
-  margin: 38px 0 18px;
-  color: $muted;
-  font-size: clamp(15px, 1.6vw, 19px);
-  letter-spacing: 0.015em;
+.hero .hero__name {
+  margin: 30px 0 0;
+  color: $paper;
+  font-size: clamp(52px, 6.2vw, 94px);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 0.96;
+}
+
+.hero .hero__name em {
+  color: $rose;
+  font-family: "Iowan Old Style", "Baskerville", "Palatino Linotype", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+}
+
+.hero__motto {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.24em;
+  margin: 22px 0 0;
+  padding-left: 16px;
+  border-left: 2px solid rgba($rose, 0.55);
+  color: #d7d5dd;
+  font-size: clamp(22px, 2.3vw, 32px);
+  font-weight: 440;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.hero__motto em {
+  color: $rose;
+  font-family: "Iowan Old Style", "Baskerville", "Palatino Linotype", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.03em;
 }
 
 .hero h1,
@@ -212,7 +248,7 @@ img, svg { display: block; max-width: 100%; }
 
 .hero__summary {
   max-width: 510px;
-  margin: 31px 0 28px;
+  margin: 26px 0 30px;
   color: #b7b8c1;
   font-size: clamp(15px, 1.45vw, 18px);
   line-height: 1.75;
@@ -502,7 +538,8 @@ img, svg { display: block; max-width: 100%; }
 .contact__social-list a b { color: $rose; font-size: 15px; font-weight: 400; }
 
 .site-footer { display: flex; min-height: 88px; align-items: center; justify-content: space-between; gap: 24px; border-top: 1px solid $line; color: $quiet; font-family: $mono; font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; }
-.site-footer a { color: #d2d0d8; font-family: $sans; font-size: 12px; font-weight: 550; letter-spacing: 0; text-transform: none; }
+.site-footer a { color: $paper; font-family: $sans; font-size: 15px; font-weight: 550; letter-spacing: -0.015em; text-transform: none; transition: color 180ms ease; }
+.site-footer a:hover { color: $rose; }
 .site-footer a span { margin-left: 8px; color: $rose; }
 
 .not-found {
@@ -541,8 +578,8 @@ img, svg { display: block; max-width: 100%; }
   .site-nav__index { display: none; }
   .hero { display: block; min-height: 740px; padding-top: 91px; padding-bottom: 92px; }
   .hero__copy { max-width: 620px; }
-  .hero__name { margin-top: 34px; }
-  .hero h1 { font-size: clamp(80px, 15vw, 116px); }
+  .hero .hero__name { margin-top: 28px; font-size: clamp(46px, 11.5vw, 72px); }
+  .hero__motto { margin-top: 18px; font-size: clamp(20px, 5vw, 28px); }
   .hero__summary { max-width: 475px; }
   .orbital-art { position: absolute; top: 110px; right: -22%; width: min(83vw, 475px); opacity: 0.57; }
   .hero__coordinates { display: none; }
@@ -590,7 +627,7 @@ img, svg { display: block; max-width: 100%; }
 }
 
 @media (max-width: 460px) {
-  .site-header__name { font-size: 11px; }
+  .site-header__name { font-size: 15px; }
   .site-header__name span { font-size: 8px; }
   .site-header__cv { gap: 8px; padding-left: 12px; font-size: 11px; }
   .site-nav { gap: 8px; }
@@ -598,8 +635,8 @@ img, svg { display: block; max-width: 100%; }
   .hero { min-height: 690px; padding-top: 79px; }
   .hero__copy { max-width: 100%; }
   .hero .eyebrow { font-size: 9px; }
-  .hero__name { font-size: 14px; }
-  .hero h1 { font-size: clamp(72px, 17vw, 88px); }
+  .hero .hero__name { font-size: clamp(40px, 11.2vw, 54px); }
+  .hero__motto { margin-top: 16px; padding-left: 12px; font-size: 20px; }
   .hero__summary { max-width: 340px; font-size: 14px; }
   .orbital-art { top: 95px; right: -42%; width: 106vw; opacity: 0.48; }
   .orbital-art__caption { display: none; }
