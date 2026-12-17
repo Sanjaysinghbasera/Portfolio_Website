@@ -54,7 +54,6 @@ function OrbitalArtwork() {
         <circle cx="440" cy="190" r="3" fill="#EBA4A1" />
         <circle cx="154" cy="403" r="2.5" fill="#AFC1F5" />
       </svg>
-      <span className="orbital-art__caption">A system in motion <i>·</i> 01</span>
     </div>
   );
 }
@@ -129,7 +128,7 @@ export default function HomePage() {
       <main id="main">
         <section className="hero page-width" id="top" aria-labelledby="hero-title">
           <div className="hero__copy">
-            <p className="eyebrow"><span className="eyebrow__dot" /> A human story, still in progress</p>
+            <p className="eyebrow">A human story, still in progress</p>
             <h1 id="hero-title" className="hero__name">
               {givenName}
               {familyName ? (
@@ -152,15 +151,6 @@ export default function HomePage() {
           </div>
 
           <OrbitalArtwork />
-
-          <div className="hero__coordinates" aria-label={contact.location}>
-            <span>KHATIMA</span><span>UTTARAKHAND</span><i />
-          </div>
-
-          <div className="hero__base">
-            <span>CS UNDERGRADUATE <i>·</i> 2024—PRESENT</span>
-            <a href="#story">Scroll to explore <span aria-hidden="true">↓</span></a>
-          </div>
         </section>
 
         <div className="chapter-ribbon" aria-hidden="true">
