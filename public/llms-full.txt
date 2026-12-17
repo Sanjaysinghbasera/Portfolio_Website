@@ -23,7 +23,7 @@ Sanjay is learning to turn programming problems into practical software. His cur
 Sanjay is seeking an internship opportunity to apply his technical skills, gain real-world development experience, and grow as a software developer.
 
 ## Contact
-- Email: iamsanjaybasera@gmail.com
+- Email: itzsanjaybasera@gmail.com
 - LinkedIn: https://www.linkedin.com/in/itzsanjaybasera
 - GitHub: https://github.com/Sanjaysinghbasera
 - LeetCode: https://leetcode.com/u/Sanjaysinghbasera

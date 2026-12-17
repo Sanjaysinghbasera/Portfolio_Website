@@ -16,7 +16,7 @@
   - [CampusX Data Science Mentorship Program 2.0](https://learnwith.campusx.in/courses/Data-Science-Mentorship-Program-DSMP-20-653f50d1e4b0d2eae855480a): applied ML workflows, feature engineering, evaluation, case studies, and deployment concepts.
 - Projects:
   - [Personal portfolio](https://github.com/Sanjaysinghbasera/Portfolio_Website): Responsive Next.js, TypeScript, and SCSS portfolio published with GitHub Pages.
-- Contact: iamsanjaybasera@gmail.com.
+- Contact: itzsanjaybasera@gmail.com.
 - LinkedIn: https://www.linkedin.com/in/itzsanjaybasera
 - GitHub: https://github.com/Sanjaysinghbasera
 - LeetCode: https://leetcode.com/u/Sanjaysinghbasera

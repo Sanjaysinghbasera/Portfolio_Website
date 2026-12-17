@@ -65,13 +65,13 @@ export const education = [
 
 export const contact = {
   name: "Sanjay Singh Basera",
-  email: "iamsanjaybasera@gmail.com",
+  email: "itzsanjaybasera@gmail.com",
   phone: "+91 82189 85624",
   location: "Khatima, Uttarakhand, India",
   linkedin: "https://www.linkedin.com/in/itzsanjaybasera",
   github: "https://github.com/Sanjaysinghbasera",
   leetcode: "https://leetcode.com/u/Sanjaysinghbasera",
-  resume: "/Sanjay_Singh_Basera_CV.pdf",
+  resume: "/Sanjay_Singh_Basera_CV.pdf?v=20261217",
 };
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
