@@ -1,4 +1,5 @@
 import { contact, navigation, publicPath } from "./data";
+import { ThemeToggle } from "./theme-toggle";
 
 export function SiteHeader() {
   return (
@@ -9,9 +10,12 @@ export function SiteHeader() {
           <span>PORTFOLIO · 2026</span>
         </a>
 
-        <a className="site-header__cv" href={publicPath(contact.resume)} target="_blank" rel="noreferrer">
-          View CV <span aria-hidden="true">↗</span>
-        </a>
+        <div className="site-header__actions">
+          <a className="site-header__cv" href={publicPath(contact.resume)} target="_blank" rel="noreferrer">
+            View CV <span aria-hidden="true">↗</span>
+          </a>
+          <ThemeToggle />
+        </div>
 
         <nav className="site-nav" aria-label="Main navigation">
           {navigation.map((item) => (

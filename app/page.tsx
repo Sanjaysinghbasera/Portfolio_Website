@@ -300,7 +300,7 @@ export default function HomePage() {
               </a>
               <a className="contact-channel" href={contact.linkedin} target="_blank" rel="noreferrer">
                 <span className="contact-channel__number">02</span>
-                <span className="contact-channel__body"><span className="mono-label">LINKEDIN</span><strong>Connect with me</strong><span className="contact-channel__note">Professional profile & conversations</span></span>
+                <span className="contact-channel__body"><span className="mono-label">LINKEDIN</span><strong>itzsanjaybasera</strong><span className="contact-channel__note">Professional profile & conversations</span></span>
                 <span className="contact-channel__arrow" aria-hidden="true">↗</span>
               </a>
             </div>

@@ -12,7 +12,7 @@ $mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
 $sans: Inter, "Avenir Next", Avenir, "Segoe UI", sans-serif;
 
 @mixin focus-ring {
-  outline: 2px solid $rose;
+  outline: 2px solid var(--rose, $rose);
   outline-offset: 5px;
 }
 

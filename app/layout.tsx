@@ -27,13 +27,28 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#090a10",
-  colorScheme: "dark",
+  themeColor: [
+    { media: "(prefers-color-scheme: dark)", color: "#090a10" },
+    { media: "(prefers-color-scheme: light)", color: "#f5efe6" },
+  ],
+  colorScheme: "dark light",
 };
+
+const themeInitScript = `(() => {
+  try {
+    const saved = localStorage.getItem("theme");
+    const theme = saved === "light" || saved === "dark" ? saved : "dark";
+    document.documentElement.dataset.theme = theme;
+    document.documentElement.style.colorScheme = theme;
+  } catch {}
+})();`;
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
   return (
-    <html lang="en">
+    <html lang="en" data-theme="dark" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
       <body>
         <PortfolioMotion />
         {children}
