@@ -1,5 +1,25 @@
+import { Fragment } from "react";
 import { contact, courseSkills, education, publicPath } from "./data";
 import { SiteHeader } from "./site-header";
+
+const ribbonItems = ["LEARN WITH INTENT", "BUILD WITH CARE", "STAY IN MOTION"];
+
+function RibbonGroup() {
+  const passes = [0, 1, 2, 3, 4];
+
+  return (
+    <div className="chapter-ribbon__group">
+      {passes.map((pass) =>
+        ribbonItems.map((item) => (
+          <Fragment key={`${pass}-${item}`}>
+            <span>{item}</span>
+            <b aria-hidden="true">✳</b>
+          </Fragment>
+        )),
+      )}
+    </div>
+  );
+}
 
 function SectionMarker({ number, label }: { number: string; label: string }) {
   return (
@@ -151,12 +171,14 @@ export default function HomePage() {
           </div>
 
           <OrbitalArtwork />
+
+          <p className="hero__quote">“Small steps, built daily, become the craft.”</p>
         </section>
 
         <div className="chapter-ribbon" aria-hidden="true">
           <div className="chapter-ribbon__track">
-            <span>LEARN WITH INTENT</span><b>✳</b><span>BUILD WITH CARE</span><b>✳</b><span>STAY IN MOTION</span><b>✳</b>
-            <span>LEARN WITH INTENT</span><b>✳</b><span>BUILD WITH CARE</span><b>✳</b><span>STAY IN MOTION</span><b>✳</b>
+            <RibbonGroup />
+            <RibbonGroup />
           </div>
         </div>
 
