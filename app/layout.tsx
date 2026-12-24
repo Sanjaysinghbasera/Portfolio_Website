@@ -28,8 +28,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: "#090a10" },
-    { media: "(prefers-color-scheme: light)", color: "#f5efe6" },
+    { media: "(prefers-color-scheme: dark)", color: "#0F1B3D" },
+    { media: "(prefers-color-scheme: light)", color: "#F3EEE3" },
   ],
   colorScheme: "dark light",
 };
@@ -37,9 +37,16 @@ export const viewport: Viewport = {
 const themeInitScript = `(() => {
   try {
     const saved = localStorage.getItem("theme");
-    const theme = saved === "light" || saved === "dark" ? saved : "dark";
-    document.documentElement.dataset.theme = theme;
-    document.documentElement.style.colorScheme = theme;
+    const systemLight = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches;
+    const theme = saved === "light" || saved === "dark" ? saved : (systemLight ? "light" : "dark");
+    const root = document.documentElement;
+    root.dataset.theme = theme;
+    root.style.colorScheme = theme;
+    const color = theme === "light" ? "#F3EEE3" : "#0F1B3D";
+    document.querySelectorAll('meta[name="theme-color"]').forEach((meta) => {
+      meta.setAttribute("content", color);
+      meta.removeAttribute("media");
+    });
   } catch {}
 })();`;
 

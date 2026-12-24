@@ -38,41 +38,24 @@ function OrbitalArtwork() {
       <svg className="orbital-art__svg" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <radialGradient id="orbital-surface" cx="0" cy="0" r="1" gradientTransform="matrix(216 236 -226 207 202 158)" gradientUnits="userSpaceOnUse">
-            <stop stopColor="#D7D8E3" stopOpacity=".9" />
-            <stop offset=".2" stopColor="#7783AA" stopOpacity=".73" />
-            <stop offset=".52" stopColor="#282D4B" stopOpacity=".92" />
-            <stop offset=".79" stopColor="#111522" />
-            <stop offset="1" stopColor="#080A11" />
+            <stop style={{ stopColor: "var(--orbital-highlight)" }} />
+            <stop offset=".42" style={{ stopColor: "var(--orbital-mid)" }} />
+            <stop offset="1" style={{ stopColor: "var(--orbital-core)" }} />
           </radialGradient>
-          <linearGradient id="orbital-edge" x1="160" y1="97" x2="458" y2="476" gradientUnits="userSpaceOnUse">
-            <stop stopColor="#F4F3F7" stopOpacity=".85" />
-            <stop offset=".45" stopColor="#6B7CAC" stopOpacity=".08" />
-            <stop offset=".75" stopColor="#D47C79" stopOpacity=".7" />
-            <stop offset="1" stopColor="#E4A69C" stopOpacity=".08" />
-          </linearGradient>
-          <linearGradient id="orbital-ribbon" x1="111" y1="341" x2="474" y2="214" gradientUnits="userSpaceOnUse">
-            <stop stopColor="#C95E66" stopOpacity=".05" />
-            <stop offset=".48" stopColor="#EAA3A0" stopOpacity=".85" />
-            <stop offset="1" stopColor="#9DB7F4" stopOpacity=".05" />
-          </linearGradient>
-          <filter id="orbital-shadow" x="61" y="59" width="485" height="493" colorInterpolationFilters="sRGB" filterUnits="userSpaceOnUse">
-            <feGaussianBlur stdDeviation="23" />
-          </filter>
         </defs>
-        <circle cx="308" cy="305" r="193" fill="#576897" fillOpacity=".22" filter="url(#orbital-shadow)" />
         <ellipse cx="302" cy="302" rx="185" ry="188" fill="url(#orbital-surface)" />
-        <ellipse cx="302" cy="302" rx="184" ry="187" stroke="url(#orbital-edge)" strokeOpacity=".72" />
+        <ellipse cx="302" cy="302" rx="184" ry="187" style={{ stroke: "var(--orbital-rim)" }} strokeWidth="1.25" />
         <g className="orbital-art__grid">
-          <ellipse cx="302" cy="302" rx="75" ry="187" stroke="#CAD2E6" strokeOpacity=".29" />
-          <ellipse cx="302" cy="302" rx="132" ry="187" stroke="#CAD2E6" strokeOpacity=".2" />
-          <ellipse cx="302" cy="302" rx="185" ry="67" stroke="#CAD2E6" strokeOpacity=".23" />
-          <ellipse cx="302" cy="302" rx="185" ry="126" stroke="#CAD2E6" strokeOpacity=".16" />
-          <path d="M119 302h366M302 115v374" stroke="#CAD2E6" strokeOpacity=".1" />
+          <ellipse cx="302" cy="302" rx="75" ry="187" style={{ stroke: "var(--orbital-grid)" }} />
+          <ellipse cx="302" cy="302" rx="132" ry="187" style={{ stroke: "var(--orbital-grid)" }} opacity=".7" />
+          <ellipse cx="302" cy="302" rx="185" ry="67" style={{ stroke: "var(--orbital-grid)" }} opacity=".85" />
+          <ellipse cx="302" cy="302" rx="185" ry="126" style={{ stroke: "var(--orbital-grid)" }} opacity=".55" />
+          <path d="M119 302h366M302 115v374" style={{ stroke: "var(--orbital-grid)" }} opacity=".4" />
         </g>
-        <path d="M118 332c61 53 108 77 178 74 61-2 106-37 183-89" stroke="url(#orbital-ribbon)" strokeWidth="2" />
-        <path d="M153 179c69-52 157-67 222-35" stroke="#F3F2FA" strokeOpacity=".42" strokeWidth="1.2" />
-        <circle cx="440" cy="190" r="3" fill="#EBA4A1" />
-        <circle cx="154" cy="403" r="2.5" fill="#AFC1F5" />
+        <path d="M118 332c61 53 108 77 178 74 61-2 106-37 183-89" style={{ stroke: "var(--accent)" }} strokeWidth="2.4" strokeLinecap="round" />
+        <path d="M153 179c69-52 157-67 222-35" style={{ stroke: "var(--orbital-arc)" }} strokeWidth="1.3" strokeLinecap="round" />
+        <circle cx="440" cy="190" r="4" style={{ fill: "var(--accent)" }} />
+        <circle cx="154" cy="403" r="3" style={{ fill: "var(--ink)" }} />
       </svg>
     </div>
   );
@@ -87,46 +70,18 @@ function ChessKnightArtwork() {
         <div className="chess-piece__model" data-chess-model>
           <svg className="chess-piece__svg" viewBox="0 0 300 380" fill="none" role="img" aria-labelledby="chess-knight-title">
             <title id="chess-knight-title">A three-dimensional chess knight</title>
-            <defs>
-              <linearGradient id="knight-shell" x1="74" y1="65" x2="226" y2="281" gradientUnits="userSpaceOnUse">
-                <stop stopColor="#F1D4C6" />
-                <stop offset=".2" stopColor="#CF8C83" />
-                <stop offset=".52" stopColor="#72516A" />
-                <stop offset=".8" stopColor="#313346" />
-                <stop offset="1" stopColor="#181B27" />
-              </linearGradient>
-              <linearGradient id="knight-side" x1="88" y1="116" x2="232" y2="281" gradientUnits="userSpaceOnUse">
-                <stop stopColor="#333044" />
-                <stop offset=".55" stopColor="#171925" />
-                <stop offset="1" stopColor="#090B11" />
-              </linearGradient>
-              <linearGradient id="knight-edge" x1="95" y1="41" x2="213" y2="257" gradientUnits="userSpaceOnUse">
-                <stop stopColor="#FFE5D5" stopOpacity=".92" />
-                <stop offset=".45" stopColor="#E7A59C" stopOpacity=".42" />
-                <stop offset="1" stopColor="#98A8D8" stopOpacity=".1" />
-              </linearGradient>
-              <linearGradient id="knight-base" x1="78" y1="298" x2="223" y2="347" gradientUnits="userSpaceOnUse">
-                <stop stopColor="#EAB6A7" />
-                <stop offset=".24" stopColor="#75546A" />
-                <stop offset=".72" stopColor="#242738" />
-                <stop offset="1" stopColor="#11131C" />
-              </linearGradient>
-              <filter id="knight-shadow" x="23" y="272" width="255" height="102" colorInterpolationFilters="sRGB" filterUnits="userSpaceOnUse">
-                <feGaussianBlur stdDeviation="13" />
-              </filter>
-            </defs>
-            <ellipse cx="151" cy="335" rx="83" ry="19" fill="#020309" fillOpacity=".68" filter="url(#knight-shadow)" />
-            <path d="M78 306c8-8 32-14 72-14 40 0 64 6 72 14l-10 31c-13 9-36 14-62 14s-49-5-62-14l-10-31Z" fill="url(#knight-base)" stroke="url(#knight-edge)" strokeOpacity=".5" />
-            <ellipse cx="150" cy="306" rx="72" ry="16" fill="#252536" stroke="#EAB6A7" strokeOpacity=".55" />
-            <ellipse cx="150" cy="305" rx="59" ry="10" fill="#171A26" stroke="#A87A84" strokeOpacity=".45" />
-            <path d="M96 292c12-14 16-31 10-47-4-10-14-21-28-32-18-14-21-34-7-51l27-31-7-29 36-62 22 39c24-9 49 0 62 20 13 20 10 42-3 59l30 19-28 17c-18 11-29 29-31 51l-3 47H96Z" transform="translate(9 8)" fill="url(#knight-side)" />
-            <path d="M96 292c12-14 16-31 10-47-4-10-14-21-28-32-18-14-21-34-7-51l27-31-7-29 36-62 22 39c24-9 49 0 62 20 13 20 10 42-3 59l30 19-28 17c-18 11-29 29-31 51l-3 47H96Z" fill="url(#knight-shell)" stroke="url(#knight-edge)" strokeWidth="1.6" />
-            <path d="m109 130 28-49 14 31-18 30m12-69-1 31c20-8 37-4 49 8 10 10 14 23 12 37l24 14-20 12c-17 10-28 25-33 44" stroke="#FFE0D1" strokeOpacity=".46" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-            <path d="M171 130c13-10 28-10 40-2 8 5 13 13 15 23l16 11-18 9c-9 5-17 11-23 18" fill="#E4A59B" fillOpacity=".24" />
-            <circle cx="204" cy="122" r="4.2" fill="#FBE0CF" />
-            <circle cx="204" cy="122" r="1.8" fill="#202331" />
-            <path d="M195 138c8 4 16 4 23 0" stroke="#F3C6B7" strokeOpacity=".68" strokeWidth="2" strokeLinecap="round" />
-            <path d="M91 310c20 10 53 14 85 11m-86-3 4 12m111-13-4 12" stroke="#F5C6B5" strokeOpacity=".58" strokeWidth="2" strokeLinecap="round" />
+            <ellipse cx="151" cy="335" rx="83" ry="19" style={{ fill: "var(--knight-shadow)" }} />
+            <path d="M78 306c8-8 32-14 72-14 40 0 64 6 72 14l-10 31c-13 9-36 14-62 14s-49-5-62-14l-10-31Z" style={{ fill: "var(--knight-base)", stroke: "var(--knight-edge)" }} strokeWidth="1.2" />
+            <ellipse cx="150" cy="306" rx="72" ry="16" style={{ fill: "var(--knight-side)", stroke: "var(--accent)" }} strokeOpacity=".75" />
+            <ellipse cx="150" cy="305" rx="59" ry="10" style={{ fill: "var(--knight-base)", stroke: "var(--knight-edge)" }} strokeOpacity=".5" />
+            <path d="M96 292c12-14 16-31 10-47-4-10-14-21-28-32-18-14-21-34-7-51l27-31-7-29 36-62 22 39c24-9 49 0 62 20 13 20 10 42-3 59l30 19-28 17c-18 11-29 29-31 51l-3 47H96Z" transform="translate(9 8)" style={{ fill: "var(--knight-side)" }} />
+            <path d="M96 292c12-14 16-31 10-47-4-10-14-21-28-32-18-14-21-34-7-51l27-31-7-29 36-62 22 39c24-9 49 0 62 20 13 20 10 42-3 59l30 19-28 17c-18 11-29 29-31 51l-3 47H96Z" style={{ fill: "var(--knight-shell)", stroke: "var(--knight-edge)" }} strokeWidth="1.6" />
+            <path d="m109 130 28-49 14 31-18 30m12-69-1 31c20-8 37-4 49 8 10 10 14 23 12 37l24 14-20 12c-17 10-28 25-33 44" style={{ stroke: "var(--knight-detail)" }} strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M171 130c13-10 28-10 40-2 8 5 13 13 15 23l16 11-18 9c-9 5-17 11-23 18" style={{ fill: "var(--accent)" }} fillOpacity=".24" />
+            <circle cx="204" cy="122" r="4.4" style={{ fill: "var(--accent)" }} />
+            <circle cx="204" cy="122" r="1.8" style={{ fill: "var(--knight-eye)" }} />
+            <path d="M195 138c8 4 16 4 23 0" style={{ stroke: "var(--knight-detail)" }} strokeWidth="2" strokeLinecap="round" />
+            <path d="M91 310c20 10 53 14 85 11m-86-3 4 12m111-13-4 12" style={{ stroke: "var(--knight-detail)" }} strokeWidth="2" strokeLinecap="round" opacity=".7" />
           </svg>
         </div>
       </div>
