@@ -4,71 +4,71 @@
 html[data-theme="dark"] {
   color-scheme: dark;
 
-  // Core dark palette: Navy (#0F1B3D), White (#FFFFFF), Hot Pink (#FF3D8B)
-  --bg: #0f1b3d;
-  --bg-deep: #0b1430;
-  --bg-elevated: #14234d;
-  --bg-header: rgba(15, 27, 61, 0.9);
-  --bg-ribbon: rgba(255, 255, 255, 0.03);
-  --bg-overlay: rgba(11, 20, 48, 0.72);
+  // Core dark palette: Deep Obsidian (#0A0B10), Soft White (#F5F6FA), Hot Pink (#FF3D8B)
+  --bg: #0a0b10;
+  --bg-deep: #07080d;
+  --bg-elevated: #12141e;
+  --bg-header: rgba(10, 11, 16, 0.9);
+  --bg-ribbon: rgba(245, 246, 250, 0.025);
+  --bg-overlay: rgba(7, 8, 13, 0.72);
 
-  --ink: #ffffff;
-  --ink-soft: rgba(255, 255, 255, 0.9);
-  --ink-body: rgba(255, 255, 255, 0.78);
-  --ink-muted: rgba(255, 255, 255, 0.66);
-  --ink-quiet: rgba(255, 255, 255, 0.56);
+  --ink: #f5f6fa;
+  --ink-soft: rgba(245, 246, 250, 0.9);
+  --ink-body: rgba(245, 246, 250, 0.78);
+  --ink-muted: rgba(245, 246, 250, 0.64);
+  --ink-quiet: rgba(245, 246, 250, 0.52);
 
   --accent: #ff3d8b;
   --accent-hover: #ff5ea0;
-  --accent-ink: #0f1b3d;
-  --accent-soft: rgba(255, 61, 139, 0.14);
-  --accent-line: rgba(255, 61, 139, 0.58);
-  --accent-glow: rgba(255, 61, 139, 0.38);
+  --accent-ink: #0a0b10;
+  --accent-soft: rgba(255, 61, 139, 0.13);
+  --accent-line: rgba(255, 61, 139, 0.55);
+  --accent-glow: rgba(255, 61, 139, 0.34);
 
-  --line: rgba(255, 255, 255, 0.15);
-  --line-soft: rgba(255, 255, 255, 0.1);
-  --line-strong: rgba(255, 255, 255, 0.28);
+  --line: rgba(245, 246, 250, 0.13);
+  --line-soft: rgba(245, 246, 250, 0.08);
+  --line-strong: rgba(245, 246, 250, 0.24);
 
   --button-primary-bg: #ff3d8b;
-  --button-primary-ink: #0f1b3d;
-  --button-primary-hover-bg: #ffffff;
-  --button-primary-hover-ink: #0f1b3d;
+  --button-primary-ink: #0a0b10;
+  --button-primary-hover-bg: #f5f6fa;
+  --button-primary-hover-ink: #0a0b10;
 
   --selection-bg: #ff3d8b;
-  --selection-ink: #0f1b3d;
+  --selection-ink: #0a0b10;
 
-  --scrollbar-track: #0b1430;
-  --scrollbar-thumb: rgba(255, 255, 255, 0.24);
+  --scrollbar-track: #07080d;
+  --scrollbar-thumb: rgba(245, 246, 250, 0.22);
   --scrollbar-thumb-hover: #ff3d8b;
 
-  --ring-line: rgba(255, 255, 255, 0.08);
-  --ring-outer: rgba(255, 255, 255, 0.025);
-  --shadow-color: rgba(5, 10, 24, 0.45);
+  --ring-line: rgba(245, 246, 250, 0.07);
+  --ring-outer: rgba(245, 246, 250, 0.02);
+  --shadow-color: rgba(0, 0, 0, 0.52);
 
   // Destination swatch preview inside the theme button (shows Light mode palette)
-  --next-bg: #f3eee3;
+  --next-bg: #faf8f5;
   --next-accent: #d9541e;
 
   // Artwork tokens
-  --orbital-highlight: rgba(255, 255, 255, 0.22);
-  --orbital-mid: #14234d;
-  --orbital-core: #0b1430;
-  --orbital-rim: rgba(255, 255, 255, 0.34);
-  --orbital-grid: rgba(255, 255, 255, 0.22);
-  --orbital-arc: rgba(255, 255, 255, 0.52);
-  --orbital-halo: rgba(255, 61, 139, 0.16);
+  --orbital-highlight: rgba(245, 246, 250, 0.2);
+  --orbital-mid: #161824;
+  --orbital-core: #07080d;
+  --orbital-rim: rgba(245, 246, 250, 0.3);
+  --orbital-grid: rgba(245, 246, 250, 0.2);
+  --orbital-arc: rgba(245, 246, 250, 0.48);
+  --orbital-halo: rgba(255, 61, 139, 0.14);
   --orbital-drop-shadow: none;
 
-  --chess-tile: rgba(255, 255, 255, 0.12);
-  --chess-tile-alt: rgba(11, 20, 48, 0.9);
-  --chess-border: rgba(255, 61, 139, 0.35);
-  --knight-shell: #182a59;
-  --knight-side: #0b1430;
-  --knight-base: #14234d;
-  --knight-edge: rgba(255, 255, 255, 0.72);
-  --knight-detail: rgba(255, 255, 255, 0.55);
-  --knight-eye: #0f1b3d;
-  --knight-shadow: rgba(5, 10, 24, 0.65);
+  --chess-tile: rgba(245, 246, 250, 0.11);
+  --chess-tile-alt: rgba(10, 11, 16, 0.92);
+  --chess-border: rgba(255, 61, 139, 0.34);
+  --knight-shell: #1c1f2e;
+  --knight-side: #090a10;
+  --knight-base: #141622;
+  --knight-edge: rgba(245, 246, 250, 0.68);
+  --knight-detail: rgba(245, 246, 250, 0.52);
+  --knight-eye: #0a0b10;
+  --knight-shadow: rgba(0, 0, 0, 0.68);
 
   --page-gutter: clamp(20px, 5.6vw, 80px);
 
@@ -87,71 +87,71 @@ html[data-theme="dark"] {
 html[data-theme="light"] {
   color-scheme: light;
 
-  // Core light palette: Cream (#F3EEE3), Ink Black (#111111), Burnt Orange (#D9541E)
-  --bg: #f3eee3;
-  --bg-deep: #eae2d3;
-  --bg-elevated: #faf7f1;
-  --bg-header: rgba(243, 238, 227, 0.92);
-  --bg-ribbon: rgba(17, 17, 17, 0.03);
-  --bg-overlay: rgba(17, 17, 17, 0.48);
+  // Core light palette: Warm Alabaster (#FAF8F5), Charcoal Ink (#1A1816), Burnt Orange (#D9541E)
+  --bg: #faf8f5;
+  --bg-deep: #f2efe9;
+  --bg-elevated: #ffffff;
+  --bg-header: rgba(250, 248, 245, 0.92);
+  --bg-ribbon: rgba(26, 24, 22, 0.025);
+  --bg-overlay: rgba(26, 24, 22, 0.45);
 
-  --ink: #111111;
-  --ink-soft: rgba(17, 17, 17, 0.9);
-  --ink-body: rgba(17, 17, 17, 0.78);
-  --ink-muted: rgba(17, 17, 17, 0.66);
-  --ink-quiet: rgba(17, 17, 17, 0.56);
+  --ink: #1a1816;
+  --ink-soft: rgba(26, 24, 22, 0.88);
+  --ink-body: rgba(26, 24, 22, 0.76);
+  --ink-muted: rgba(26, 24, 22, 0.62);
+  --ink-quiet: rgba(26, 24, 22, 0.52);
 
   --accent: #d9541e;
-  --accent-hover: #c44816;
-  --accent-ink: #111111;
-  --accent-soft: rgba(217, 84, 30, 0.12);
-  --accent-line: rgba(217, 84, 30, 0.58);
-  --accent-glow: rgba(217, 84, 30, 0.28);
+  --accent-hover: #b84214;
+  --accent-ink: #faf8f5;
+  --accent-soft: rgba(217, 84, 30, 0.1);
+  --accent-line: rgba(217, 84, 30, 0.52);
+  --accent-glow: rgba(217, 84, 30, 0.24);
 
-  --line: rgba(17, 17, 17, 0.14);
-  --line-soft: rgba(17, 17, 17, 0.09);
-  --line-strong: rgba(17, 17, 17, 0.28);
+  --line: rgba(26, 24, 22, 0.12);
+  --line-soft: rgba(26, 24, 22, 0.08);
+  --line-strong: rgba(26, 24, 22, 0.24);
 
-  --button-primary-bg: #d9541e;
-  --button-primary-ink: #111111;
-  --button-primary-hover-bg: #111111;
-  --button-primary-hover-ink: #f3eee3;
+  --button-primary-bg: #1a1816;
+  --button-primary-ink: #faf8f5;
+  --button-primary-hover-bg: #d9541e;
+  --button-primary-hover-ink: #faf8f5;
 
   --selection-bg: #d9541e;
-  --selection-ink: #f3eee3;
+  --selection-ink: #faf8f5;
 
-  --scrollbar-track: #eae2d3;
-  --scrollbar-thumb: rgba(17, 17, 17, 0.26);
+  --scrollbar-track: #f2efe9;
+  --scrollbar-thumb: rgba(26, 24, 22, 0.24);
   --scrollbar-thumb-hover: #d9541e;
 
-  --ring-line: rgba(17, 17, 17, 0.08);
-  --ring-outer: rgba(17, 17, 17, 0.025);
-  --shadow-color: rgba(17, 17, 17, 0.16);
+  --ring-line: rgba(26, 24, 22, 0.07);
+  --ring-outer: rgba(26, 24, 22, 0.02);
+  --shadow-color: rgba(26, 24, 22, 0.14);
 
   // Destination swatch preview inside the theme button (shows Dark mode palette)
-  --next-bg: #0f1b3d;
+  --next-bg: #0a0b10;
   --next-accent: #ff3d8b;
 
   // Artwork tokens
-  --orbital-highlight: #faf7f1;
-  --orbital-mid: #f3eee3;
-  --orbital-core: #e5dccb;
-  --orbital-rim: rgba(17, 17, 17, 0.42);
-  --orbital-grid: rgba(17, 17, 17, 0.22);
-  --orbital-arc: rgba(17, 17, 17, 0.45);
-  --orbital-halo: rgba(217, 84, 30, 0.12);
-  --orbital-drop-shadow: drop-shadow(0 22px 34px rgba(17, 17, 17, 0.12));
+  --orbital-highlight: #ffffff;
+  --orbital-mid: #f5f2ec;
+  --orbital-core: #e5e0d7;
+  --orbital-rim: rgba(26, 24, 22, 0.36);
+  --orbital-grid: rgba(26, 24, 22, 0.18);
+  --orbital-arc: rgba(26, 24, 22, 0.42);
+  --orbital-halo: rgba(217, 84, 30, 0.1);
+  --orbital-drop-shadow: drop-shadow(0 22px 34px rgba(26, 24, 22, 0.1));
 
-  --chess-tile: rgba(17, 17, 17, 0.14);
-  --chess-tile-alt: rgba(243, 238, 227, 0.92);
-  --chess-border: rgba(217, 84, 30, 0.4);
-  --knight-shell: #faf7f1;
-  --knight-side: #111111;
-  --knight-base: #eae2d3;
-  --knight-edge: #111111;
-  --knight-detail: rgba(17, 17, 17, 0.65);
-  --knight-eye: #f3eee3;
-  --knight-shadow: rgba(17, 17, 17, 0.22);
+  --chess-tile: rgba(26, 24, 22, 0.12);
+  --chess-tile-alt: rgba(250, 248, 245, 0.94);
+  --chess-border: rgba(217, 84, 30, 0.36);
+  --knight-shell: #ffffff;
+  --knight-side: #1a1816;
+  --knight-base: #eae5dc;
+  --knight-edge: #1a1816;
+  --knight-detail: rgba(26, 24, 22, 0.62);
+  --knight-eye: #faf8f5;
+  --knight-shadow: rgba(26, 24, 22, 0.18);
 }
 
 * { box-sizing: border-box; }

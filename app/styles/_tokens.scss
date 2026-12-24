@@ -1,15 +1,15 @@
 // Centralized typography, layout, and motion tokens.
-// Theme colors are defined strictly from the two reference palettes:
-// - Dark:  Navy (#0F1B3D), White (#FFFFFF), Hot Pink (#FF3D8B)
-// - Light: Cream (#F3EEE3), Ink Black (#111111), Burnt Orange (#D9541E)
+// Tuned for crisp editorial contrast and visual harmony between backgrounds and fonts:
+// - Dark:  Obsidian (#0A0B10), Soft White (#F5F6FA), Hot Pink (#FF3D8B)
+// - Light: Warm Alabaster (#FAF8F5), Charcoal Ink (#1A1816), Burnt Orange (#D9541E)
 
-$dark-navy: #0f1b3d;
-$dark-white: #ffffff;
-$dark-pink: #ff3d8b;
+$dark-bg: #0a0b10;
+$dark-ink: #f5f6fa;
+$dark-accent: #ff3d8b;
 
-$light-cream: #f3eee3;
-$light-ink: #111111;
-$light-orange: #d9541e;
+$light-bg: #faf8f5;
+$light-ink: #1a1816;
+$light-accent: #d9541e;
 
 $mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
 $sans: Inter, "Avenir Next", Avenir, "Segoe UI", sans-serif;

@@ -19,8 +19,8 @@ const TRANSITION_DURATION_MS = 940;
 const SPLASH_EASING = "cubic-bezier(0.22, 1, 0.36, 1)";
 const SPLASH_POINTS = 144;
 const THEME_META: Record<Theme, { color: string; accent: string; label: string }> = {
-  dark: { color: "#0F1B3D", accent: "#FF3D8B", label: "Navy" },
-  light: { color: "#F3EEE3", accent: "#D9541E", label: "Cream" },
+  dark: { color: "#0A0B10", accent: "#FF3D8B", label: "Dark" },
+  light: { color: "#FAF8F5", accent: "#D9541E", label: "Light" },
 };
 
 function getStoredTheme(): Theme | null {
@@ -331,8 +331,8 @@ export function ThemeToggle() {
         <span className="theme-splash-btn__core" />
       </span>
       <span className="theme-splash-btn__label" aria-hidden="true">
-        <span className="theme-splash-btn__text theme-splash-btn__text--to-light">Cream</span>
-        <span className="theme-splash-btn__text theme-splash-btn__text--to-dark">Navy</span>
+        <span className="theme-splash-btn__text theme-splash-btn__text--to-light">Light</span>
+        <span className="theme-splash-btn__text theme-splash-btn__text--to-dark">Dark</span>
       </span>
     </button>
   );

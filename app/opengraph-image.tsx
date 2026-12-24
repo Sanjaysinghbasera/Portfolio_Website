@@ -17,8 +17,8 @@ function AsteriskMark() {
 export default function OpenGraphImage() {
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", background: "#0F1B3D", color: "#FFFFFF", padding: "64px 76px", position: "relative", overflow: "hidden", fontFamily: "sans-serif" }}>
-        <div style={{ position: "absolute", width: 420, height: 420, borderRadius: 999, right: -80, top: 98, background: "#0B1430", border: "1px solid rgba(255,255,255,0.22)" }} />
+      <div style={{ width: "100%", height: "100%", display: "flex", background: "#0A0B10", color: "#F5F6FA", padding: "64px 76px", position: "relative", overflow: "hidden", fontFamily: "sans-serif" }}>
+        <div style={{ position: "absolute", width: 420, height: 420, borderRadius: 999, right: -80, top: 98, background: "#12141E", border: "1px solid rgba(245,246,250,0.22)" }} />
         <div style={{ position: "absolute", width: 444, height: 258, borderRadius: "50%", right: -90, top: 180, border: "2px solid #FF3D8B", transform: "rotate(-28deg)" }} />
         <div style={{ position: "relative", display: "flex", flexDirection: "column", justifyContent: "space-between", width: "100%" }}>
           <div style={{ display: "flex", justifyContent: "space-between", fontSize: 17, letterSpacing: 4, color: "rgba(255,255,255,0.68)" }}>
@@ -26,7 +26,7 @@ export default function OpenGraphImage() {
           </div>
           <div style={{ display: "flex", flexDirection: "column" }}>
             <span style={{ fontSize: 22, letterSpacing: 3, color: "#FF3D8B", marginBottom: 16 }}>A HUMAN STORY, STILL IN PROGRESS</span>
-            <span style={{ fontSize: 78, lineHeight: 0.98, letterSpacing: -3, fontWeight: 700, color: "#FFFFFF" }}>Sanjay Singh Basera</span>
+            <span style={{ fontSize: 78, lineHeight: 0.98, letterSpacing: -3, fontWeight: 700, color: "#F5F6FA" }}>Sanjay Singh Basera</span>
             <span style={{ fontSize: 34, lineHeight: 1.2, color: "#FF3D8B", fontStyle: "italic", marginTop: 14 }}>Still becoming.</span>
             <span style={{ fontSize: 24, color: "rgba(255,255,255,0.78)", marginTop: 24 }}>Computer Science · Python · Problem solving</span>
           </div>

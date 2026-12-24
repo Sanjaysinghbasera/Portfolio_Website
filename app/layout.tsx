@@ -28,8 +28,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: "#0F1B3D" },
-    { media: "(prefers-color-scheme: light)", color: "#F3EEE3" },
+    { media: "(prefers-color-scheme: dark)", color: "#0A0B10" },
+    { media: "(prefers-color-scheme: light)", color: "#FAF8F5" },
   ],
   colorScheme: "dark light",
 };
@@ -42,7 +42,7 @@ const themeInitScript = `(() => {
     const root = document.documentElement;
     root.dataset.theme = theme;
     root.style.colorScheme = theme;
-    const color = theme === "light" ? "#F3EEE3" : "#0F1B3D";
+    const color = theme === "light" ? "#FAF8F5" : "#0A0B10";
     document.querySelectorAll('meta[name="theme-color"]').forEach((meta) => {
       meta.setAttribute("content", color);
       meta.removeAttribute("media");
