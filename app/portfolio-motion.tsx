@@ -9,8 +9,46 @@ export function PortfolioMotion() {
   const progressBarRef = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
+    const navLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>('.site-nav a[href^="#"]'));
+    const sections = navLinks
+      .map((link) => document.getElementById(link.getAttribute("href")?.slice(1) ?? ""))
+      .filter((section): section is HTMLElement => section !== null);
+
+    let observer: IntersectionObserver | null = null;
+    if (sections.length > 0 && "IntersectionObserver" in window) {
+      const setActive = (id: string) => {
+        navLinks.forEach((link) => {
+          const isMatch = link.getAttribute("href") === `#${id}`;
+          link.classList.toggle("is-active", isMatch);
+          if (isMatch) {
+            link.setAttribute("aria-current", "true");
+          } else {
+            link.removeAttribute("aria-current");
+          }
+        });
+      };
+
+      observer = new IntersectionObserver(
+        (entries) => {
+          const visible = entries
+            .filter((entry) => entry.isIntersecting)
+            .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+          if (visible[0]?.target.id) {
+            setActive(visible[0].target.id);
+          }
+        },
+        { rootMargin: "-25% 0px -55% 0px", threshold: [0.1, 0.35, 0.6] },
+      );
+
+      sections.forEach((section) => observer?.observe(section));
+    }
+
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reducedMotion) return;
+    if (reducedMotion) {
+      return () => {
+        observer?.disconnect();
+      };
+    }
 
     gsap.registerPlugin(ScrollTrigger);
     document.documentElement.classList.add("motion-ready");
@@ -108,6 +146,7 @@ export function PortfolioMotion() {
     });
 
     return () => {
+      observer?.disconnect();
       context.revert();
       document.documentElement.classList.remove("motion-ready");
     };

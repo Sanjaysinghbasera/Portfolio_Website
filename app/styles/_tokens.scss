@@ -1,30 +1,35 @@
-// Centralized typography, layout, and motion tokens.
-// Tuned for crisp editorial contrast and visual harmony between backgrounds and fonts:
-// - Dark:  Obsidian (#0A0B10), Soft White (#F5F6FA), Hot Pink (#FF3D8B)
-// - Light: Warm Alabaster (#FAF8F5), Charcoal Ink (#1A1816), Burnt Orange (#D9541E)
+// Centralized typography, palette, layout, and motion tokens.
+// Visual identity: Warm Editorial + Forest Green
+// - Light (default): Cream #F4F0E7, Sand #E9E3D7, Surface #FBF9F4, Forest #20382B,
+//   Gold #C69A55, Terracotta #B96B3D, Charcoal #292D27, Muted #77766B, Border #D8D0C2
+// - Dark: Deep Forest Night harmonized with Cream, Gold, and Terracotta (no pure black/white/neon)
 
-$dark-bg: #0a0b10;
-$dark-ink: #f5f6fa;
-$dark-accent: #ff3d8b;
+$cream: #f4f0e7;
+$sand: #e9e3d7;
+$surface: #fbf9f4;
+$forest: #20382b;
+$forest-hover: #304c3b;
+$gold: #c69a55;
+$terracotta: #b96b3d;
+$charcoal: #292d27;
+$muted: #77766b;
+$border: #d8d0c2;
+$border-dark: #3d5948;
 
-$light-bg: #faf8f5;
-$light-ink: #1a1816;
-$light-accent: #d9541e;
-
-$mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-$sans: Inter, "Avenir Next", Avenir, "Segoe UI", sans-serif;
-$serif: "Iowan Old Style", "Baskerville", "Palatino Linotype", Georgia, serif;
+$serif: var(--font-playfair), "Playfair Display", Georgia, serif;
+$sans: var(--font-dm-sans), "DM Sans", "Avenir Next", system-ui, sans-serif;
+$mono: var(--font-ibm-plex-mono), "IBM Plex Mono", ui-monospace, Consolas, monospace;
 
 @mixin focus-ring {
-  outline: 2px solid var(--accent);
-  outline-offset: 4px;
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: 3px;
 }
 
 @mixin page-gutter {
-  width: min(100% - 64px, 1320px);
+  width: min(100% - 64px, 1280px);
   margin-inline: auto;
 
   @media (max-width: 640px) {
-    width: min(100% - 40px, 1320px);
+    width: min(100% - 40px, 1280px);
   }
 }

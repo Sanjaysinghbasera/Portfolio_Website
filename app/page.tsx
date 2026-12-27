@@ -101,33 +101,35 @@ export default function HomePage() {
       <SiteHeader />
 
       <main id="main">
-        <section className="hero page-width" id="top" aria-labelledby="hero-title">
-          <div className="hero__copy">
-            <p className="eyebrow">A human story, still in progress</p>
-            <h1 id="hero-title" className="hero__name">
-              {givenName}
-              {familyName ? (
-                <>
-                  <br />
-                  <em>{familyName}</em>
-                </>
-              ) : null}
-            </h1>
-            <p className="hero__motto">
-              Still <em>becoming.</em>
-            </p>
-            <p className="hero__summary">
-              A Computer Science student learning to turn problems into practical software—grounded in Python, data structures, and an expanding front-end practice.
-            </p>
-            <div className="hero__actions">
-              <a className="button button--light" href="#story">Follow the journey <span aria-hidden="true">↓</span></a>
-              <a className="text-link" href={publicPath(contact.resume)} target="_blank" rel="noreferrer">Read my CV <span aria-hidden="true">↗</span></a>
+        <section className="hero" id="top" aria-labelledby="hero-title">
+          <div className="hero__inner page-width">
+            <div className="hero__copy">
+              <p className="eyebrow">A human story, still in progress</p>
+              <h1 id="hero-title" className="hero__name">
+                {givenName}
+                {familyName ? (
+                  <>
+                    <br />
+                    <em>{familyName}</em>
+                  </>
+                ) : null}
+              </h1>
+              <p className="hero__motto">
+                Still <em>becoming.</em>
+              </p>
+              <p className="hero__summary">
+                A Computer Science student learning to turn problems into practical software—grounded in Python, data structures, and an expanding front-end practice.
+              </p>
+              <div className="hero__actions">
+                <a className="button button--primary" href="#story">Follow the journey <span aria-hidden="true">↓</span></a>
+                <a className="button button--secondary" href={publicPath(contact.resume)} target="_blank" rel="noreferrer">Read my CV <span aria-hidden="true">↗</span></a>
+              </div>
             </div>
+
+            <OrbitalArtwork />
+
+            <p className="hero__quote">“Small steps, built daily, become the craft.”</p>
           </div>
-
-          <OrbitalArtwork />
-
-          <p className="hero__quote">“Small steps, built daily, become the craft.”</p>
         </section>
 
         <div className="chapter-ribbon" aria-hidden="true">
@@ -137,21 +139,23 @@ export default function HomePage() {
           </div>
         </div>
 
-        <section className="story section-space page-width" id="story" aria-labelledby="story-title">
-          <SectionMarker number="01" label="THE PERSON" />
-          <div className="story__grid">
-            <h2 id="story-title" data-reveal>Curiosity is a<br /><em>good starting point.</em></h2>
-            <div className="story__body" data-reveal>
-              <p className="story__lead">I’m Sanjay—a Computer Science student who enjoys solving programming problems, learning new technologies, and understanding how software comes together.</p>
-              <p>Right now, my focus is on strong fundamentals and steady practice: Python, data structures and algorithms, and growing my front-end skills. I work in a Linux-based environment and use GitHub as part of my development workflow.</p>
-              <p>This portfolio is a record of that process: what I know today, what I’m learning next, and the practical work I’m building toward.</p>
-              <a className="text-link" href="#practice">What I’m working on <span aria-hidden="true">↓</span></a>
+        <section className="story section-space" id="story" aria-labelledby="story-title">
+          <div className="page-width">
+            <SectionMarker number="01" label="THE PERSON" />
+            <div className="story__grid">
+              <h2 id="story-title" data-reveal>Curiosity is a<br /><em>good starting point.</em></h2>
+              <div className="story__body" data-reveal>
+                <p className="story__lead">I’m Sanjay—a Computer Science student who enjoys solving programming problems, learning new technologies, and understanding how software comes together.</p>
+                <p>Right now, my focus is on strong fundamentals and steady practice: Python, data structures and algorithms, and growing my front-end skills. I work in a Linux-based environment and use GitHub as part of my development workflow.</p>
+                <p>This portfolio is a record of that process: what I know today, what I’m learning next, and the practical work I’m building toward.</p>
+                <a className="text-link" href="#practice">What I’m working on <span aria-hidden="true">↓</span></a>
+              </div>
             </div>
-          </div>
-          <div className="story__footnote" data-reveal>
-            <span className="mono-label">A NOTE ON PROGRESS</span>
-            <p>Still learning is not a footnote. It’s the story.</p>
-            <span className="story__asterisk" aria-hidden="true">✳</span>
+            <div className="story__footnote" data-reveal>
+              <span className="mono-label">A NOTE ON PROGRESS</span>
+              <p>Still learning is not a footnote. It’s the story.</p>
+              <span className="story__asterisk" aria-hidden="true">✳</span>
+            </div>
           </div>
         </section>
 
@@ -188,29 +192,31 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="learning section-space page-width" id="learning" aria-labelledby="learning-title">
-          <SectionMarker number="03" label="THE LEARNING" />
-          <div className="learning__heading">
-            <div>
-              <p className="eyebrow eyebrow--muted">A foundation, in progress</p>
-              <h2 id="learning-title" data-reveal>Every chapter<br /><em>adds a layer.</em></h2>
+        <section className="learning section-space" id="learning" aria-labelledby="learning-title">
+          <div className="page-width">
+            <SectionMarker number="03" label="THE LEARNING" />
+            <div className="learning__heading">
+              <div>
+                <p className="eyebrow eyebrow--muted">A foundation, in progress</p>
+                <h2 id="learning-title" data-reveal>Every chapter<br /><em>adds a layer.</em></h2>
+              </div>
+              <p data-reveal>My formal education is the framework; consistent practice is how I keep filling it in.</p>
             </div>
-            <p data-reveal>My formal education is the framework; consistent practice is how I keep filling it in.</p>
-          </div>
 
-          <div className="education-list">
-            {education.map((entry, index) => (
-              <article className="education-row" key={entry.period} data-reveal>
-                <span className="education-row__index">0{index + 1}</span>
-                <div className="education-row__period">{entry.period}</div>
-                <div className="education-row__detail">
-                  <span className="mono-label">{entry.level}</span>
-                  <h3>{entry.title}</h3>
-                  <p>{entry.institution}{entry.location ? ` · ${entry.location}` : ""}</p>
-                </div>
-                <strong className="education-row__result">{entry.result}</strong>
-              </article>
-            ))}
+            <div className="education-list">
+              {education.map((entry, index) => (
+                <article className="education-row" key={entry.period} data-reveal>
+                  <span className="education-row__index">0{index + 1}</span>
+                  <div className="education-row__period">{entry.period}</div>
+                  <div className="education-row__detail">
+                    <span className="mono-label">{entry.level}</span>
+                    <h3>{entry.title}</h3>
+                    <p>{entry.institution}{entry.location ? ` · ${entry.location}` : ""}</p>
+                  </div>
+                  <strong className="education-row__result">{entry.result}</strong>
+                </article>
+              ))}
+            </div>
           </div>
         </section>
 
@@ -239,41 +245,45 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="contact section-space page-width" id="contact" aria-labelledby="contact-title">
-          <SectionMarker number="05" label="LEARNING & SOCIALS" />
-          <div className="contact__main">
-            <div className="contact__intro" data-reveal>
-              <p className="eyebrow eyebrow--muted">Email, LinkedIn & social profiles</p>
-              <h2 id="contact-title">Let’s start<br /><em>with a hello.</em></h2>
-              <p className="contact__copy">Reach me by email or connect on LinkedIn. Follow what I’m learning and building through my profiles.</p>
+        <section className="contact section-space" id="contact" aria-labelledby="contact-title">
+          <div className="page-width">
+            <SectionMarker number="05" label="LEARNING & SOCIALS" />
+            <div className="contact__main">
+              <div className="contact__intro" data-reveal>
+                <p className="eyebrow eyebrow--muted">Email, LinkedIn & social profiles</p>
+                <h2 id="contact-title">Let’s start<br /><em>with a hello.</em></h2>
+                <p className="contact__copy">Reach me by email or connect on LinkedIn. Follow what I’m learning and building through my profiles.</p>
+              </div>
+              <div className="contact__channels" data-reveal>
+                <a className="contact-channel" href={`mailto:${contact.email}`}>
+                  <span className="contact-channel__number">01</span>
+                  <span className="contact-channel__body"><span className="mono-label">EMAIL</span><strong>{contact.email}</strong><span className="contact-channel__note">Send me a message</span></span>
+                  <span className="contact-channel__arrow" aria-hidden="true">↗</span>
+                </a>
+                <a className="contact-channel" href={contact.linkedin} target="_blank" rel="noreferrer">
+                  <span className="contact-channel__number">02</span>
+                  <span className="contact-channel__body"><span className="mono-label">LINKEDIN</span><strong>itzsanjaybasera</strong><span className="contact-channel__note">Professional profile & conversations</span></span>
+                  <span className="contact-channel__arrow" aria-hidden="true">↗</span>
+                </a>
+              </div>
             </div>
-            <div className="contact__channels" data-reveal>
-              <a className="contact-channel" href={`mailto:${contact.email}`}>
-                <span className="contact-channel__number">01</span>
-                <span className="contact-channel__body"><span className="mono-label">EMAIL</span><strong>{contact.email}</strong><span className="contact-channel__note">Send me a message</span></span>
-                <span className="contact-channel__arrow" aria-hidden="true">↗</span>
-              </a>
-              <a className="contact-channel" href={contact.linkedin} target="_blank" rel="noreferrer">
-                <span className="contact-channel__number">02</span>
-                <span className="contact-channel__body"><span className="mono-label">LINKEDIN</span><strong>itzsanjaybasera</strong><span className="contact-channel__note">Professional profile & conversations</span></span>
-                <span className="contact-channel__arrow" aria-hidden="true">↗</span>
-              </a>
-            </div>
-          </div>
-          <div className="contact__socials" data-reveal>
-            <span className="mono-label">LEARNING & SOCIAL PROFILES</span>
-            <div className="contact__social-list">
-              <a href={contact.github} target="_blank" rel="noreferrer">GitHub <span>@Sanjaysinghbasera</span><b aria-hidden="true">↗</b></a>
-              <a href={contact.leetcode} target="_blank" rel="noreferrer">LeetCode <span>Problem-solving profile</span><b aria-hidden="true">↗</b></a>
+            <div className="contact__socials" data-reveal>
+              <span className="mono-label">LEARNING & SOCIAL PROFILES</span>
+              <div className="contact__social-list">
+                <a href={contact.github} target="_blank" rel="noreferrer">GitHub <span>@Sanjaysinghbasera</span><b aria-hidden="true">↗</b></a>
+                <a href={contact.leetcode} target="_blank" rel="noreferrer">LeetCode <span>Problem-solving profile</span><b aria-hidden="true">↗</b></a>
+              </div>
             </div>
           </div>
         </section>
       </main>
 
-      <footer className="site-footer page-width">
-        <a href="#top">{contact.name} <span>↑</span></a>
-        <span>Learning. Building. Becoming.</span>
-        <span>© {new Date().getFullYear()} · Khatima, India</span>
+      <footer className="site-footer">
+        <div className="site-footer__inner page-width">
+          <a href="#top">{contact.name} <span>↑</span></a>
+          <span>Learning. Building. Becoming.</span>
+          <span>© {new Date().getFullYear()} · Khatima, India</span>
+        </div>
       </footer>
     </>
   );

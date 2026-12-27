@@ -11,7 +11,7 @@ export default function NotFound() {
         <p className="not-found__copy">
           The page you asked for isn’t here—or hasn’t been built yet. Head back to the main portfolio.
         </p>
-        <Link className="button button--light" href="/">
+        <Link className="button button--primary" href="/">
           Return home <span aria-hidden="true">↗</span>
         </Link>
       </main>

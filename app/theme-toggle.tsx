@@ -19,18 +19,9 @@ const TRANSITION_DURATION_MS = 940;
 const SPLASH_EASING = "cubic-bezier(0.22, 1, 0.36, 1)";
 const SPLASH_POINTS = 144;
 const THEME_META: Record<Theme, { color: string; accent: string; label: string }> = {
-  dark: { color: "#0A0B10", accent: "#FF3D8B", label: "Dark" },
-  light: { color: "#FAF8F5", accent: "#D9541E", label: "Light" },
+  light: { color: "#F4F0E7", accent: "#B96B3D", label: "Cream" },
+  dark: { color: "#16261D", accent: "#C69A55", label: "Forest" },
 };
-
-function getStoredTheme(): Theme | null {
-  try {
-    const saved = localStorage.getItem(STORAGE_KEY);
-    return saved === "light" || saved === "dark" ? saved : null;
-  } catch {
-    return null;
-  }
-}
 
 function syncThemeMeta(theme: Theme) {
   const color = THEME_META[theme].color;
@@ -145,28 +136,14 @@ function createSplashOverlay(
 }
 
 export function ThemeToggle() {
-  const [theme, setTheme] = useState<Theme>("dark");
+  const [theme, setTheme] = useState<Theme>("light");
   const isAnimatingRef = useRef(false);
   const dropRef = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
-    const initial: Theme = document.documentElement.dataset.theme === "light" ? "light" : "dark";
+    const initial: Theme = document.documentElement.dataset.theme === "dark" ? "dark" : "light";
     setTheme(initial);
     syncThemeMeta(initial);
-
-    if (!window.matchMedia) return;
-    const media = window.matchMedia("(prefers-color-scheme: light)");
-    const onSystemChange = (event: MediaQueryListEvent) => {
-      if (getStoredTheme() !== null) return;
-      const next: Theme = event.matches ? "light" : "dark";
-      document.documentElement.dataset.theme = next;
-      document.documentElement.style.colorScheme = next;
-      syncThemeMeta(next);
-      setTheme(next);
-    };
-
-    media.addEventListener("change", onSystemChange);
-    return () => media.removeEventListener("change", onSystemChange);
   }, []);
 
   const handleToggle = (event: MouseEvent<HTMLButtonElement>) => {
