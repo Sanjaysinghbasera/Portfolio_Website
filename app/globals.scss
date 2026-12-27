@@ -4,69 +4,70 @@
 html[data-theme="light"] {
   color-scheme: light;
 
-  // Exact Warm Editorial + Forest Green palette
-  --background: #f4f0e7;
-  --background-secondary: #e9e3d7;
-  --surface: #fbf9f4;
-  --surface-dark: #20382b;
-  --primary: #20382b;
-  --primary-hover: #304c3b;
-  --accent: #c69a55;
-  --accent-secondary: #b96b3d;
-  --text-primary: #292d27;
-  --text-secondary: #77766b;
-  --text-light: #f4f0e7;
-  --border: #d8d0c2;
-  --border-dark: #3d5948;
+  // Cool Light Grey + Deep Forest Green + Rose Pink palette
+  --background: #e5e5e3;
+  --background-secondary: #d8dadd;
+  --surface: #f3f3f1;
+  --surface-dark: #193b2b;
+  --primary: #193b2b;
+  --primary-hover: #244f3b;
+  --accent: #e83e78;
+  --accent-secondary: #c92d65;
+  --accent-hover: #c92d65;
+  --text-primary: #292d2b;
+  --text-secondary: #5a605d;
+  --text-light: #f3f3f1;
+  --border: #c8cbc9;
+  --border-dark: #2f5844;
 
-  // Semantic editorial tokens derived strictly from the palette above
-  --hero-bg: linear-gradient(145deg, #f4f0e7 0%, #e9e3d7 100%);
-  --header-bg: rgba(244, 240, 231, 0.9);
-  --nav-text: #20382b;
-  --nav-hover-bg: rgba(32, 56, 43, 0.06);
-  --nav-active: #b96b3d;
-  --hero-heading: #20382b;
-  --card-bg: #fbf9f4;
-  --card-shadow: 0 4px 16px rgba(32, 56, 43, 0.05);
-  --card-shadow-hover: 0 10px 24px rgba(32, 56, 43, 0.09);
-  --tag-bg: #f4f0e7;
-  --btn-secondary-hover: rgba(32, 56, 43, 0.07);
-  --dark-card-bg: #264233;
-  --dark-text-muted: rgba(244, 240, 231, 0.78);
-  --dark-text-quiet: rgba(244, 240, 231, 0.64);
-  --grain-color: rgba(41, 45, 39, 0.035);
-  --overlay-bg: rgba(32, 56, 43, 0.45);
-  --scrollbar-track: #e9e3d7;
-  --scrollbar-thumb: rgba(32, 56, 43, 0.28);
-  --scrollbar-thumb-hover: #20382b;
+  // Semantic tokens derived strictly from the cool grey, forest green & rose pink palette
+  --hero-bg: linear-gradient(145deg, #e5e5e3 0%, #d8dadd 100%);
+  --header-bg: rgba(229, 229, 227, 0.9);
+  --nav-text: #193b2b;
+  --nav-hover-bg: rgba(232, 62, 120, 0.09);
+  --nav-active: #c92d65;
+  --hero-heading: #193b2b;
+  --card-bg: #f3f3f1;
+  --card-shadow: 0 4px 16px rgba(25, 59, 43, 0.06);
+  --card-shadow-hover: 0 10px 24px rgba(25, 59, 43, 0.11);
+  --tag-bg: #e5e5e3;
+  --btn-secondary-hover: rgba(201, 45, 101, 0.08);
+  --dark-card-bg: #1f4634;
+  --dark-text-muted: rgba(243, 243, 241, 0.8);
+  --dark-text-quiet: rgba(243, 243, 241, 0.66);
+  --grain-color: rgba(41, 45, 43, 0.032);
+  --overlay-bg: rgba(25, 59, 43, 0.48);
+  --scrollbar-track: #d8dadd;
+  --scrollbar-thumb: rgba(25, 59, 43, 0.28);
+  --scrollbar-thumb-hover: #e83e78;
 
   // Destination swatch preview inside the theme button (Forest Night dark mode)
-  --next-bg: #16261d;
-  --next-accent: #c69a55;
+  --next-bg: #11241b;
+  --next-accent: #e83e78;
 
   // Orbital plate artwork tokens
-  --orbital-highlight: #fbf9f4;
-  --orbital-mid: #f4f0e7;
-  --orbital-core: #e9e3d7;
-  --orbital-rim: rgba(32, 56, 43, 0.42);
-  --orbital-grid: rgba(32, 56, 43, 0.16);
-  --orbital-arc: #b96b3d;
-  --orbital-accent: #c69a55;
-  --orbital-dot: #20382b;
-  --orbital-halo: rgba(198, 154, 85, 0.12);
+  --orbital-highlight: #f3f3f1;
+  --orbital-mid: #e5e5e3;
+  --orbital-core: #d8dadd;
+  --orbital-rim: rgba(25, 59, 43, 0.4);
+  --orbital-grid: rgba(25, 59, 43, 0.16);
+  --orbital-arc: #e83e78;
+  --orbital-accent: #e83e78;
+  --orbital-dot: #c92d65;
+  --orbital-halo: rgba(232, 62, 120, 0.12);
 
   // Chess knight artwork tokens (inside dark forest Projects section)
-  --chess-tile: rgba(244, 240, 231, 0.12);
-  --chess-tile-alt: rgba(22, 38, 29, 0.88);
-  --chess-border: rgba(198, 154, 85, 0.36);
-  --knight-shell: #f4f0e7;
-  --knight-side: #16261d;
-  --knight-base: #2a4737;
-  --knight-edge: rgba(198, 154, 85, 0.72);
-  --knight-detail: rgba(32, 56, 43, 0.56);
-  --knight-accent: #c69a55;
-  --knight-eye: #20382b;
-  --knight-shadow: rgba(17, 30, 23, 0.52);
+  --chess-tile: rgba(243, 243, 241, 0.12);
+  --chess-tile-alt: rgba(17, 36, 27, 0.88);
+  --chess-border: rgba(232, 62, 120, 0.38);
+  --knight-shell: #f3f3f1;
+  --knight-side: #11241b;
+  --knight-base: #244f3b;
+  --knight-edge: rgba(232, 62, 120, 0.72);
+  --knight-detail: rgba(25, 59, 43, 0.56);
+  --knight-accent: #e83e78;
+  --knight-eye: #193b2b;
+  --knight-shadow: rgba(17, 36, 27, 0.54);
 
   // Compat aliases for shared references
   --ink: var(--text-primary);
@@ -87,66 +88,67 @@ html[data-theme="light"] {
 html[data-theme="dark"] {
   color-scheme: dark;
 
-  // Harmonized Deep Forest Night editorial palette (zero pure black, white, blue, purple, or neon)
-  --background: #16261d;
-  --background-secondary: #1b2f24;
-  --surface: #20382b;
-  --surface-dark: #111e17;
-  --primary: #c69a55;
-  --primary-hover: #d3ad70;
-  --accent: #c69a55;
-  --accent-secondary: #d4895c;
-  --text-primary: #f4f0e7;
-  --text-secondary: #c2beb1;
-  --text-light: #f4f0e7;
-  --border: #344d3e;
-  --border-dark: #3d5948;
+  // Harmonized Deep Forest Night editorial palette (cool grey, forest green & rose pink — zero orange/beige)
+  --background: #11241b;
+  --background-secondary: #162e22;
+  --surface: #193b2b;
+  --surface-dark: #0d1c15;
+  --primary: #e83e78;
+  --primary-hover: #c92d65;
+  --accent: #e83e78;
+  --accent-secondary: #e83e78;
+  --accent-hover: #c92d65;
+  --text-primary: #f3f3f1;
+  --text-secondary: #b8c1bc;
+  --text-light: #f3f3f1;
+  --border: #2f5844;
+  --border-dark: #2f5844;
 
-  --hero-bg: linear-gradient(145deg, #16261d 0%, #1b2f24 100%);
-  --header-bg: rgba(22, 38, 29, 0.9);
-  --nav-text: #f4f0e7;
-  --nav-hover-bg: rgba(244, 240, 231, 0.07);
-  --nav-active: #c69a55;
-  --hero-heading: #f4f0e7;
-  --card-bg: #20382b;
-  --card-shadow: 0 4px 16px rgba(17, 30, 23, 0.28);
-  --card-shadow-hover: 0 10px 26px rgba(17, 30, 23, 0.42);
-  --tag-bg: #16261d;
-  --btn-secondary-hover: rgba(244, 240, 231, 0.08);
-  --dark-card-bg: #182b20;
-  --dark-text-muted: rgba(244, 240, 231, 0.78);
-  --dark-text-quiet: rgba(244, 240, 231, 0.64);
-  --grain-color: rgba(244, 240, 231, 0.03);
-  --overlay-bg: rgba(17, 30, 23, 0.68);
-  --scrollbar-track: #111e17;
-  --scrollbar-thumb: rgba(244, 240, 231, 0.24);
-  --scrollbar-thumb-hover: #c69a55;
+  --hero-bg: linear-gradient(145deg, #11241b 0%, #162e22 100%);
+  --header-bg: rgba(17, 36, 27, 0.9);
+  --nav-text: #f3f3f1;
+  --nav-hover-bg: rgba(232, 62, 120, 0.12);
+  --nav-active: #e83e78;
+  --hero-heading: #f3f3f1;
+  --card-bg: #193b2b;
+  --card-shadow: 0 4px 16px rgba(13, 28, 21, 0.32);
+  --card-shadow-hover: 0 10px 26px rgba(13, 28, 21, 0.45);
+  --tag-bg: #11241b;
+  --btn-secondary-hover: rgba(232, 62, 120, 0.12);
+  --dark-card-bg: #142c20;
+  --dark-text-muted: rgba(243, 243, 241, 0.8);
+  --dark-text-quiet: rgba(243, 243, 241, 0.66);
+  --grain-color: rgba(243, 243, 241, 0.03);
+  --overlay-bg: rgba(13, 28, 21, 0.72);
+  --scrollbar-track: #0d1c15;
+  --scrollbar-thumb: rgba(243, 243, 241, 0.24);
+  --scrollbar-thumb-hover: #e83e78;
 
-  // Destination swatch preview inside the theme button (Warm Cream light mode)
-  --next-bg: #f4f0e7;
-  --next-accent: #b96b3d;
+  // Destination swatch preview inside the theme button (Cool Grey light mode)
+  --next-bg: #e5e5e3;
+  --next-accent: #e83e78;
 
-  --orbital-highlight: #2a4737;
-  --orbital-mid: #20382b;
-  --orbital-core: #111e17;
-  --orbital-rim: rgba(198, 154, 85, 0.52);
-  --orbital-grid: rgba(244, 240, 231, 0.16);
-  --orbital-arc: #d4895c;
-  --orbital-accent: #c69a55;
-  --orbital-dot: #f4f0e7;
-  --orbital-halo: rgba(198, 154, 85, 0.1);
+  --orbital-highlight: #244f3b;
+  --orbital-mid: #193b2b;
+  --orbital-core: #0d1c15;
+  --orbital-rim: rgba(232, 62, 120, 0.52);
+  --orbital-grid: rgba(243, 243, 241, 0.16);
+  --orbital-arc: #e83e78;
+  --orbital-accent: #e83e78;
+  --orbital-dot: #f3f3f1;
+  --orbital-halo: rgba(232, 62, 120, 0.12);
 
-  --chess-tile: rgba(244, 240, 231, 0.12);
-  --chess-tile-alt: rgba(17, 30, 23, 0.9);
-  --chess-border: rgba(198, 154, 85, 0.42);
-  --knight-shell: #f4f0e7;
-  --knight-side: #111e17;
-  --knight-base: #20382b;
-  --knight-edge: rgba(198, 154, 85, 0.72);
-  --knight-detail: rgba(32, 56, 43, 0.58);
-  --knight-accent: #c69a55;
-  --knight-eye: #16261d;
-  --knight-shadow: rgba(11, 20, 15, 0.55);
+  --chess-tile: rgba(243, 243, 241, 0.12);
+  --chess-tile-alt: rgba(13, 28, 21, 0.9);
+  --chess-border: rgba(232, 62, 120, 0.42);
+  --knight-shell: #f3f3f1;
+  --knight-side: #0d1c15;
+  --knight-base: #193b2b;
+  --knight-edge: rgba(232, 62, 120, 0.72);
+  --knight-detail: rgba(25, 59, 43, 0.58);
+  --knight-accent: #e83e78;
+  --knight-eye: #11241b;
+  --knight-shadow: rgba(13, 28, 21, 0.58);
 }
 
 * { box-sizing: border-box; }
@@ -384,7 +386,7 @@ dialog::backdrop { background: var(--overlay-bg); }
 
 .site-nav a:hover {
   background: var(--nav-hover-bg);
-  color: var(--primary);
+  color: var(--accent-hover);
 }
 
 .site-nav a.is-active,
@@ -600,20 +602,16 @@ html[data-theme="light"] .theme-splash-btn__text--to-dark { display: inline; }
 
 .button--primary,
 .button--light {
-  border: 1px solid var(--primary);
-  background: var(--primary);
+  border: 1px solid var(--accent);
+  background: var(--accent);
   color: var(--text-light);
-}
-
-html[data-theme="dark"] .button--primary,
-html[data-theme="dark"] .button--light {
-  color: #16261d;
 }
 
 .button--primary:hover,
 .button--light:hover {
-  border-color: var(--primary-hover);
-  background: var(--primary-hover);
+  border-color: var(--accent-hover);
+  background: var(--accent-hover);
+  color: var(--text-light);
 }
 
 .button--secondary {
@@ -623,7 +621,9 @@ html[data-theme="dark"] .button--light {
 }
 
 .button--secondary:hover {
+  border-color: var(--accent-hover);
   background: var(--btn-secondary-hover);
+  color: var(--accent-hover);
 }
 
 .text-link {
@@ -771,7 +771,7 @@ html[data-theme="dark"] .button--light {
   font-weight: 500;
 }
 
-/* Story section (#F4F0E7) */
+/* Story section (#E5E5E3) */
 .story {
   background: var(--background);
   border-bottom: 1px solid var(--border);
@@ -826,7 +826,7 @@ html[data-theme="dark"] .button--light {
 
 .story__asterisk { color: var(--accent); font-size: 20px; }
 
-/* Practice section (#E9E3D7) */
+/* Practice section (#D8DADD) */
 .practice {
   background: var(--background-secondary);
   border-bottom: 1px solid var(--border);
@@ -954,7 +954,7 @@ html[data-theme="dark"] .button--light {
   background: var(--accent);
 }
 
-/* Learning section (#F4F0E7) */
+/* Learning section (#E5E5E3) */
 .learning {
   background: var(--background);
   border-bottom: 1px solid var(--border);
@@ -1054,7 +1054,7 @@ html[data-theme="dark"] .button--light {
   white-space: nowrap;
 }
 
-/* Projects section (Dark Forest Green #20382B centerpiece band) */
+/* Projects section (Dark Forest Green #193B2B centerpiece band) */
 .projects {
   background: var(--surface-dark);
   color: var(--text-light);
@@ -1186,7 +1186,7 @@ html[data-theme="dark"] .button--light {
   width: 50%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: rgba(198, 154, 85, 0.22);
+  background: rgba(232, 62, 120, 0.2);
   filter: blur(44px);
 }
 
@@ -1232,7 +1232,7 @@ html[data-theme="dark"] .button--light {
 .project-card__art-label i { padding-inline: 5px; color: var(--accent); font-style: normal; }
 @keyframes chessFloat { 0%, 100% { transform: translateY(2px); } 50% { transform: translateY(-7px); } }
 
-/* Contact section (#E9E3D7) */
+/* Contact section (#D8DADD) */
 .contact {
   background: var(--background-secondary);
 }
@@ -1339,7 +1339,7 @@ html[data-theme="dark"] .button--light {
 
 .contact__social-list a b { color: var(--accent-secondary); font-size: 15px; font-weight: 400; }
 
-/* Footer (#20382B) */
+/* Footer (#193B2B) */
 .site-footer {
   background: var(--surface-dark);
   color: var(--text-light);
@@ -1467,6 +1467,6 @@ html[data-theme="dark"] .button--light {
 
 @media print {
   .site-header, .reading-progress, .chapter-ribbon, .hero__actions, .site-footer { display: none; }
-  body { background: #f4f0e7; color: #292d27; }
+  body { background: #e5e5e3; color: #292d2b; }
   .motion-ready [data-reveal] { visibility: visible; opacity: 1; transform: none; }
 }
