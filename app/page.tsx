@@ -231,7 +231,7 @@ export default function HomePage() {
 
         <section className="learning section-space" id="learning" aria-labelledby="learning-title">
           <div className="page-width">
-            <SectionMarker number="04" label="THE LEARNING" />
+            <SectionMarker number="04" label="EDUCATION" />
             <div className="learning__heading">
               <div>
                 <p className="eyebrow eyebrow--muted">A foundation, in progress</p>
