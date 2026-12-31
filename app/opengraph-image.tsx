@@ -22,7 +22,7 @@ export default function OpenGraphImage() {
         <div style={{ position: "absolute", width: 444, height: 258, borderRadius: "50%", right: -90, top: 180, border: "2px solid #E61E6E", transform: "rotate(-28deg)" }} />
         <div style={{ position: "relative", display: "flex", flexDirection: "column", justifyContent: "space-between", width: "100%" }}>
           <div style={{ display: "flex", justifyContent: "space-between", fontSize: 17, letterSpacing: 4, color: "#535957", fontFamily: "monospace" }}>
-            <span>PORTFOLIO · 2026</span><span>KHATIMA · INDIA</span>
+            <span>SANJAY SINGH BASERA</span><span>PORTFOLIO · 2026</span>
           </div>
           <div style={{ display: "flex", flexDirection: "column" }}>
             <span style={{ fontSize: 18, letterSpacing: 3, color: "#C9185E", marginBottom: 16, fontFamily: "monospace" }}>A HUMAN STORY, STILL IN PROGRESS</span>

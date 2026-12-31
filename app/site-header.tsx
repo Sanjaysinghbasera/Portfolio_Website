@@ -2,18 +2,27 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { contact, navigation, publicPath } from "./data";
+import { contact, navigation, publicPath, splitFullName } from "./data";
 import { ThemeToggle } from "./theme-toggle";
 
 export function SiteHeader() {
   const pathname = usePathname() ?? "/";
   const isHome = pathname === "/" || pathname === "";
+  const { firstNames, lastName } = splitFullName(contact.name);
 
   return (
     <header className="site-header">
       <div className="site-header__inner page-width">
         <Link className="site-header__name" href={isHome ? "#top" : "/"} aria-label={`${contact.name}, back to top`}>
-          {contact.name}
+          <strong className="site-header__wordmark">
+            {firstNames}
+            {lastName ? (
+              <>
+                {" "}
+                <em>{lastName}</em>
+              </>
+            ) : null}
+          </strong>
           <span>PORTFOLIO · 2026</span>
         </Link>
 

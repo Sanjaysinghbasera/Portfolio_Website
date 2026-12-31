@@ -1,6 +1,8 @@
 import { Fragment } from "react";
-import { contact, courseSkills, education, publicPath } from "./data";
+import { contact, education, publicPath, splitFullName } from "./data";
 import { SiteHeader } from "./site-header";
+import { RoadmapDashboard } from "./ai-engineering-journey/roadmap-dashboard";
+import "./ai-engineering-journey/roadmap.scss";
 
 const ribbonItems = ["LEARN WITH INTENT", "BUILD WITH CARE", "STAY IN MOTION"];
 
@@ -140,6 +142,7 @@ function ChessKnightArtwork() {
 }
 
 export default function HomePage() {
+  const { firstNames, lastName } = splitFullName(contact.name);
   const nameParts = contact.name.trim().split(/\s+/);
   const givenName = nameParts[0] ?? contact.name;
   const familyName = nameParts.slice(1).join(" ");
@@ -156,15 +159,11 @@ export default function HomePage() {
             <div className="hero__copy">
               <p className="eyebrow">A human story, still in progress</p>
               <h1 id="hero-title" className="hero__name">
-                {givenName}
-                {familyName ? (
-                  <>
-                    <br />
-                    <em>{familyName}</em>
-                  </>
-                ) : null}
+                <span className="hero__name-given">{givenName}</span>
+                {familyName ? <em className="hero__name-family">{familyName}</em> : null}
               </h1>
-              <p className="hero__motto">
+              <p className="hero__tagline">
+                <span className="hero__tagline-rule" aria-hidden="true" />
                 Still <em>becoming.</em>
               </p>
               <p className="hero__summary">
@@ -198,7 +197,7 @@ export default function HomePage() {
                 <p className="story__lead">I’m Sanjay—a Computer Science student who enjoys solving programming problems, learning new technologies, and understanding how software comes together.</p>
                 <p>Right now, my focus is on strong fundamentals and steady practice: Python, data structures and algorithms, and growing my front-end skills. I work in a Linux-based environment and use GitHub as part of my development workflow.</p>
                 <p>This portfolio is a record of that process: what I know today, what I’m learning next, and the practical work I’m building toward.</p>
-                <a className="text-link" href="#practice">What I’m working on <span aria-hidden="true">↓</span></a>
+                <a className="text-link" href="#roadmap">What I’m working on <span aria-hidden="true">↓</span></a>
               </div>
             </div>
             <div className="story__footnote" data-reveal>
@@ -209,42 +208,16 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="practice section-space" id="practice" aria-labelledby="practice-title">
+        <section className="roadmap section-space" id="roadmap" aria-label="AI Engineering Roadmap">
           <div className="page-width">
-            <SectionMarker number="02" label="THE PRACTICE" />
-            <div className="practice__intro">
-              <div>
-                <p className="eyebrow eyebrow--muted">Learning by doing</p>
-                <h2 id="practice-title" data-reveal>Build the<br /><em>next proof.</em></h2>
-              </div>
-              <p className="practice__statement" data-reveal>The practical project portfolio is in progress. I’m developing the experience to show my fundamentals in real, useful work—and I’ll add projects here when they’re ready to stand on their own.</p>
-            </div>
-
-            <div className="practice-path" aria-label="Completed CampusX course skills">
-              {courseSkills.map((group) => (
-                <article className="practice-step practice-step--course" key={group.courseUrl} data-reveal>
-                  <span className="practice-step__category">CAMPUSX COURSE</span>
-                  <h3>
-                    <a className="practice-step__course-link" href={group.courseUrl} target="_blank" rel="noreferrer">
-                      {group.title}<span aria-hidden="true"> ↗</span>
-                    </a>
-                  </h3>
-                  <p>{group.summary}</p>
-                  <p className="practice-step__details">{group.details}</p>
-                  <div className="practice-step__course-tags" aria-label={`Topics covered in ${group.title}`}>
-                    {group.items.map((item) => <span className="skill-tag" key={item}>{item}</span>)}
-                  </div>
-                  <span className="practice-step__state"><i /> Completed</span>
-                </article>
-              ))}
-            </div>
-
+            <SectionMarker number="03" label="THE ROADMAP" />
           </div>
+          <RoadmapDashboard />
         </section>
 
         <section className="learning section-space" id="learning" aria-labelledby="learning-title">
           <div className="page-width">
-            <SectionMarker number="03" label="THE LEARNING" />
+            <SectionMarker number="04" label="THE LEARNING" />
             <div className="learning__heading">
               <div>
                 <p className="eyebrow eyebrow--muted">A foundation, in progress</p>
@@ -272,7 +245,7 @@ export default function HomePage() {
 
         <section className="projects section-space" id="projects" aria-labelledby="projects-title">
           <div className="page-width projects__inner">
-            <SectionMarker number="04" label="PROJECTS" />
+            <SectionMarker number="05" label="PROJECTS" />
             <div className="projects__intro">
               <div>
                 <p className="eyebrow eyebrow--muted">Learning by building</p>
@@ -297,7 +270,7 @@ export default function HomePage() {
 
         <section className="contact section-space" id="contact" aria-labelledby="contact-title">
           <div className="page-width">
-            <SectionMarker number="05" label="LEARNING & SOCIALS" />
+            <SectionMarker number="06" label="LEARNING & SOCIALS" />
             <div className="contact__main">
               <div className="contact__intro" data-reveal>
                 <p className="eyebrow eyebrow--muted">Email, LinkedIn & social profiles</p>
@@ -330,7 +303,16 @@ export default function HomePage() {
 
       <footer className="site-footer">
         <div className="site-footer__inner page-width">
-          <a href="#top">{contact.name} <span>↑</span></a>
+          <a className="site-footer__brand" href="#top" aria-label={`${contact.name}, back to top`}>
+            {firstNames}
+            {lastName ? (
+              <>
+                {" "}
+                <em>{lastName}</em>
+              </>
+            ) : null}{" "}
+            <span aria-hidden="true">↑</span>
+          </a>
           <span>Learning. Building. Becoming.</span>
           <span>© {new Date().getFullYear()} · Khatima, India</span>
         </div>
