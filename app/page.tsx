@@ -1,5 +1,5 @@
 import { Fragment } from "react";
-import { contact, courseSkills, publicPath } from "./data";
+import { contact, courseSkills, education, publicPath } from "./data";
 import { SiteHeader } from "./site-header";
 
 const ribbonItems = ["LEARN WITH INTENT", "BUILD WITH CARE", "STAY IN MOTION"];
@@ -242,9 +242,37 @@ export default function HomePage() {
           </div>
         </section>
 
+        <section className="learning section-space" id="learning" aria-labelledby="learning-title">
+          <div className="page-width">
+            <SectionMarker number="03" label="THE LEARNING" />
+            <div className="learning__heading">
+              <div>
+                <p className="eyebrow eyebrow--muted">A foundation, in progress</p>
+                <h2 id="learning-title" data-reveal>Every chapter<br /><em>adds a layer.</em></h2>
+              </div>
+              <p data-reveal>My formal education is the framework; consistent practice is how I keep filling it in.</p>
+            </div>
+
+            <div className="education-list">
+              {education.map((entry, index) => (
+                <article className="education-row" key={entry.period} data-reveal>
+                  <span className="education-row__index">0{index + 1}</span>
+                  <div className="education-row__period">{entry.period}</div>
+                  <div className="education-row__detail">
+                    <span className="mono-label">{entry.level}</span>
+                    <h3>{entry.title}</h3>
+                    <p>{entry.institution}{entry.location ? ` · ${entry.location}` : ""}</p>
+                  </div>
+                  <strong className="education-row__result">{entry.result}</strong>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
         <section className="projects section-space" id="projects" aria-labelledby="projects-title">
           <div className="page-width projects__inner">
-            <SectionMarker number="03" label="PROJECTS" />
+            <SectionMarker number="04" label="PROJECTS" />
             <div className="projects__intro">
               <div>
                 <p className="eyebrow eyebrow--muted">Learning by building</p>
@@ -269,7 +297,7 @@ export default function HomePage() {
 
         <section className="contact section-space" id="contact" aria-labelledby="contact-title">
           <div className="page-width">
-            <SectionMarker number="04" label="LEARNING & SOCIALS" />
+            <SectionMarker number="05" label="LEARNING & SOCIALS" />
             <div className="contact__main">
               <div className="contact__intro" data-reveal>
                 <p className="eyebrow eyebrow--muted">Email, LinkedIn & social profiles</p>
