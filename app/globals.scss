@@ -59,8 +59,8 @@ html[data-theme="light"] {
   --orbital-dot: #0a2f1f;
   --orbital-shadow: #6e737a;
 
-  // Light-theme Projects & Contact surface tokens (cool grey harmony)
-  --projects-bg: var(--background-secondary);
+  // Light-theme Projects & Contact surface tokens (alternates cleanly with Practice)
+  --projects-bg: var(--background);
   --projects-border: var(--border);
   --projects-card-bg: var(--card-bg);
   --projects-heading: var(--hero-heading);
@@ -74,7 +74,7 @@ html[data-theme="light"] {
   --projects-tag-border: var(--border);
   --projects-link: var(--primary);
   --projects-link-hover: var(--accent-hover);
-  --contact-bg: var(--background);
+  --contact-bg: var(--background-secondary);
   --knight-glow: rgba(230, 30, 110, 0.14);
 
   // Chess knight artwork tokens (harmonized for light grey Projects section)
