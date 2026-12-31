@@ -1,8 +1,7 @@
 import { Fragment } from "react";
+import Link from "next/link";
 import { contact, education, publicPath, splitFullName } from "./data";
 import { SiteHeader } from "./site-header";
-import { RoadmapDashboard } from "./ai-engineering-journey/roadmap-dashboard";
-import "./ai-engineering-journey/roadmap.scss";
 
 const ribbonItems = ["LEARN WITH INTENT", "BUILD WITH CARE", "STAY IN MOTION"];
 
@@ -208,11 +207,26 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="roadmap section-space" id="roadmap" aria-label="AI Engineering Roadmap">
+        <section className="roadmap section-space" id="roadmap" aria-labelledby="roadmap-title">
           <div className="page-width">
             <SectionMarker number="03" label="THE ROADMAP" />
+            <div className="roadmap-preview">
+              <div className="roadmap-preview__copy" data-reveal>
+                <p className="eyebrow eyebrow--muted">A direction to grow into</p>
+                <h2 id="roadmap-title">AI Engineering<br /><em>Journey.</em></h2>
+                <p>Explore the learning path I’m following, from programming and computer science foundations through data, machine learning, deep learning, LLMs, AI agents, and deployment.</p>
+                <Link className="button button--primary" href="/ai-engineering-journey/">
+                  Explore roadmap <span aria-hidden="true">↗</span>
+                </Link>
+              </div>
+              <div className="roadmap-preview__path" aria-label="Roadmap focus areas" data-reveal>
+                <span>01 <b>Programming & computer science</b></span>
+                <span>02 <b>Data & machine learning</b></span>
+                <span>03 <b>Deep learning & generative AI</b></span>
+                <span>04 <b>AI systems & deployment</b></span>
+              </div>
+            </div>
           </div>
-          <RoadmapDashboard />
         </section>
 
         <section className="learning section-space" id="learning" aria-labelledby="learning-title">

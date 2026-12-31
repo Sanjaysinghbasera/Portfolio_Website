@@ -698,9 +698,9 @@ export function RoadmapDashboard() {
         <div className="page-width roadmap-hero__inner">
           <div className="roadmap-hero__copy">
             <p className="eyebrow">AI Engineer · Learning Tracker</p>
-            <h2 id="roadmap-hero-title" className="roadmap-hero__title">
+            <h1 id="roadmap-hero-title" className="roadmap-hero__title">
               AI Engineering <em>Journey</em>
-            </h2>
+            </h1>
             <p className="roadmap-hero__subtitle">
               My journey from programming fundamentals to advanced AI engineering.
             </p>

@@ -1,6 +1,6 @@
 # Firebase Setup — Live Public AI Engineering Progress
 
-The **AI Engineering Roadmap** section (`/#roadmap`) supports real-time public progress synchronization using **Firebase Firestore** and administrator-only writes via **Firebase Authentication**.
+The detailed **AI Engineering Journey** page (`/ai-engineering-journey/`), opened from the homepage Roadmap section, supports real-time public progress synchronization using **Firebase Firestore** and administrator-only writes via **Firebase Authentication**.
 
 No Firebase credentials or private keys are committed to this repository. Until you add your Firebase project's public web config, the page honestly displays a `Firestore not configured` status banner instead of faking live sync with `localStorage`.
 
@@ -99,6 +99,6 @@ When you check or uncheck a topic in **Administrator mode**, `onSnapshot` pushes
 If you already checked topics in the standalone HTML checklist:
 
 1. Open the standalone checklist and click **Export progress** to download `ai-roadmap-progress.json`.
-2. Open the Roadmap section on your portfolio (`/#roadmap`) and click **Admin sign in**.
+2. Open `/ai-engineering-journey/` from the portfolio’s Roadmap section and click **Admin sign in**.
 3. Click **Import progress** and select your downloaded `ai-roadmap-progress.json`.
 4. Confirm — all checked items sync to Firestore immediately.
