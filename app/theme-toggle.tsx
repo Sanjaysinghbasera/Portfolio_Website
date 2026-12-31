@@ -19,8 +19,8 @@ const TRANSITION_DURATION_MS = 940;
 const SPLASH_EASING = "cubic-bezier(0.22, 1, 0.36, 1)";
 const SPLASH_POINTS = 144;
 const THEME_META: Record<Theme, { color: string; accent: string; label: string }> = {
-  light: { color: "#E5E5E3", accent: "#E83E78", label: "Light" },
-  dark: { color: "#11241B", accent: "#C92D65", label: "Dark" },
+  light: { color: "#ECECEF", accent: "#E61E6E", label: "Light" },
+  dark: { color: "#11241B", accent: "#D4895C", label: "Dark" },
 };
 
 function syncThemeMeta(theme: Theme) {

@@ -1,23 +1,24 @@
 // Centralized typography, palette, layout, and motion tokens.
-// Visual identity: Cool Light Grey + Deep Forest Green + Rose Pink
-// - Light (default): Grey #E5E5E3, Subtle Grey #D8DADD, Panel #F3F3F1,
-//   Forest #193B2B, Rose Pink #E83E78, Deep Rose #C92D65, Charcoal #292D2B
+// Visual identity: Cool Silver-Grey + Deep Forest Green + Vibrant Rose Pink
+// - Light (default): Grey #ECECEF, Subtle Grey #DFE1E5, Panel #F4F4F5,
+//   Forest #0A2F1F, Button Forest #0B2E20, Rose Pink #E61E6E, Deep Rose #C9185E, Charcoal #1F2422
 // - Dark: Deep Forest Night harmonized with Cool Grey and Rose Pink (zero orange/beige)
 
-$grey-bg: #e5e5e3;
-$grey-subtle: #d8dadd;
-$grey-panel: #f3f3f1;
-$grey-border: #c8cbc9;
+$grey-bg: #ececef;
+$grey-subtle: #dfe1e5;
+$grey-panel: #f4f4f5;
+$grey-border: #cfd2d6;
 
-$forest: #193b2b;
-$forest-hover: #244f3b;
-$forest-border: #2f5844;
+$forest: #0a2f1f;
+$forest-primary: #0b2e20;
+$forest-hover: #144330;
+$forest-border: #214a37;
 
-$rose: #e83e78;
-$rose-deep: #c92d65;
+$rose: #e61e6e;
+$rose-deep: #c9185e;
 
-$charcoal: #292d2b;
-$muted: #5a605d;
+$charcoal: #1f2422;
+$muted: #535957;
 
 $serif: var(--font-playfair), "Playfair Display", Georgia, serif;
 $sans: var(--font-dm-sans), "DM Sans", "Avenir Next", system-ui, sans-serif;

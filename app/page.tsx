@@ -31,31 +31,80 @@ function SectionMarker({ number, label }: { number: string; label: string }) {
   );
 }
 
+function HeroBackdrop() {
+  return (
+    <svg
+      className="hero__waves"
+      viewBox="0 0 1440 820"
+      preserveAspectRatio="xMidYMid slice"
+      fill="none"
+      aria-hidden="true"
+    >
+      <defs>
+        <linearGradient id="hero-wave-tl-1" x1="0" y1="0" x2="360" y2="260" gradientUnits="userSpaceOnUse">
+          <stop style={{ stopColor: "var(--wave-deep)" }} stopOpacity=".82" />
+          <stop offset="1" style={{ stopColor: "var(--wave-mid)" }} stopOpacity=".24" />
+        </linearGradient>
+        <linearGradient id="hero-wave-tl-2" x1="0" y1="40" x2="540" y2="320" gradientUnits="userSpaceOnUse">
+          <stop style={{ stopColor: "var(--wave-mid)" }} stopOpacity=".5" />
+          <stop offset="1" style={{ stopColor: "var(--wave-soft)" }} stopOpacity="0" />
+        </linearGradient>
+        <linearGradient id="hero-wave-br-1" x1="480" y1="820" x2="1440" y2="520" gradientUnits="userSpaceOnUse">
+          <stop style={{ stopColor: "var(--wave-soft)" }} stopOpacity=".65" />
+          <stop offset=".55" style={{ stopColor: "var(--wave-mid)" }} stopOpacity=".48" />
+          <stop offset="1" style={{ stopColor: "var(--wave-deep)" }} stopOpacity=".52" />
+        </linearGradient>
+        <linearGradient id="hero-wave-br-2" x1="760" y1="820" x2="1440" y2="490" gradientUnits="userSpaceOnUse">
+          <stop style={{ stopColor: "var(--wave-mid)" }} stopOpacity=".72" />
+          <stop offset=".6" style={{ stopColor: "var(--wave-deep)" }} stopOpacity=".62" />
+          <stop offset="1" style={{ stopColor: "var(--wave-deep)" }} stopOpacity=".85" />
+        </linearGradient>
+        <linearGradient id="hero-wave-br-3" x1="920" y1="820" x2="1440" y2="610" gradientUnits="userSpaceOnUse">
+          <stop style={{ stopColor: "var(--wave-highlight)" }} stopOpacity=".6" />
+          <stop offset="1" style={{ stopColor: "var(--wave-mid)" }} stopOpacity=".36" />
+        </linearGradient>
+      </defs>
+      {/* Top-left flowing silk curves */}
+      <path d="M0 0h420C270 30 140 96 0 218V0Z" fill="url(#hero-wave-tl-2)" />
+      <path d="M0 0h175C108 55 52 128 0 212V0Z" fill="url(#hero-wave-tl-1)" />
+      <path d="M0 212C76 112 184 36 330 0" stroke="var(--wave-highlight)" strokeOpacity=".55" strokeWidth="1.2" />
+      {/* Bottom and right rolling silk waves */}
+      <path d="M40 820C280 715 510 660 760 666C975 671 1170 595 1440 492V820H40Z" fill="url(#hero-wave-br-1)" />
+      <path d="M495 820C740 698 1005 636 1235 552C1315 523 1384 498 1440 486V820H495Z" fill="url(#hero-wave-br-2)" />
+      <path d="M775 820C990 742 1218 708 1440 668V820H775Z" fill="url(#hero-wave-br-3)" />
+      <path d="M40 820C280 715 510 660 760 666C975 671 1170 595 1440 492" stroke="var(--wave-highlight)" strokeOpacity=".6" strokeWidth="1.4" />
+    </svg>
+  );
+}
+
 function OrbitalArtwork() {
   return (
     <div className="orbital-art" aria-hidden="true" data-reveal>
-      <span className="orbital-art__halo" />
-      <svg className="orbital-art__svg" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <svg className="orbital-art__svg" viewBox="0 0 520 520" fill="none" xmlns="http://www.w3.org/2000/svg">
         <defs>
-          <radialGradient id="orbital-surface" cx="0" cy="0" r="1" gradientTransform="matrix(216 236 -226 207 202 158)" gradientUnits="userSpaceOnUse">
-            <stop style={{ stopColor: "var(--orbital-highlight)" }} />
-            <stop offset=".42" style={{ stopColor: "var(--orbital-mid)" }} />
-            <stop offset="1" style={{ stopColor: "var(--orbital-core)" }} />
+          <radialGradient id="orbital-ground-shadow" cx="0" cy="0" r="1" gradientTransform="translate(260 448) scale(130 14)" gradientUnits="userSpaceOnUse">
+            <stop style={{ stopColor: "var(--orbital-shadow)" }} stopOpacity=".24" />
+            <stop offset="1" style={{ stopColor: "var(--orbital-shadow)" }} stopOpacity="0" />
           </radialGradient>
         </defs>
-        <ellipse cx="302" cy="302" rx="185" ry="188" fill="url(#orbital-surface)" />
-        <ellipse cx="302" cy="302" rx="184" ry="187" style={{ stroke: "var(--orbital-rim)" }} strokeWidth="1.25" />
+        <ellipse cx="260" cy="448" rx="130" ry="14" fill="url(#orbital-ground-shadow)" />
+        {/* Outer fine orbital frame */}
+        <circle cx="260" cy="252" r="168" style={{ stroke: "var(--orbital-rim)" }} strokeWidth="1.25" />
+        {/* Rotating delicate wireframe meridians & latitudes */}
         <g className="orbital-art__grid">
-          <ellipse cx="302" cy="302" rx="75" ry="187" style={{ stroke: "var(--orbital-grid)" }} />
-          <ellipse cx="302" cy="302" rx="132" ry="187" style={{ stroke: "var(--orbital-grid)" }} opacity=".7" />
-          <ellipse cx="302" cy="302" rx="185" ry="67" style={{ stroke: "var(--orbital-grid)" }} opacity=".85" />
-          <ellipse cx="302" cy="302" rx="185" ry="126" style={{ stroke: "var(--orbital-grid)" }} opacity=".55" />
-          <path d="M119 302h366M302 115v374" style={{ stroke: "var(--orbital-grid)" }} opacity=".4" />
+          <ellipse cx="260" cy="252" rx="164" ry="86" transform="rotate(-32 260 252)" style={{ stroke: "var(--orbital-grid)" }} strokeWidth="1" />
+          <ellipse cx="260" cy="252" rx="166" ry="72" transform="rotate(24 260 252)" style={{ stroke: "var(--orbital-grid)" }} strokeWidth="1" />
+          <ellipse cx="260" cy="252" rx="108" ry="166" transform="rotate(-18 260 252)" style={{ stroke: "var(--orbital-grid)" }} strokeWidth="0.95" opacity=".82" />
+          <ellipse cx="260" cy="252" rx="84" ry="165" transform="rotate(36 260 252)" style={{ stroke: "var(--orbital-grid)" }} strokeWidth="0.95" opacity=".75" />
+          <ellipse cx="260" cy="252" rx="154" ry="52" transform="rotate(42 260 252)" style={{ stroke: "var(--orbital-grid)" }} strokeWidth="0.9" opacity=".68" />
+          <ellipse cx="260" cy="252" rx="146" ry="62" transform="rotate(-54 260 252)" style={{ stroke: "var(--orbital-grid)" }} strokeWidth="0.9" opacity=".62" />
         </g>
-        <path d="M118 332c61 53 108 77 178 74 61-2 106-37 183-89" style={{ stroke: "var(--accent)" }} strokeWidth="2.4" strokeLinecap="round" />
-        <path d="M153 179c69-52 157-67 222-35" style={{ stroke: "var(--orbital-arc)" }} strokeWidth="1.3" strokeLinecap="round" />
-        <circle cx="440" cy="190" r="4" style={{ fill: "var(--accent)" }} />
-        <circle cx="154" cy="403" r="3" style={{ fill: "var(--ink)" }} />
+        {/* Signature rose-pink sweeping orbital arcs */}
+        <path d="M126 155C180 94 268 78 342 108" style={{ stroke: "var(--orbital-arc)" }} strokeWidth="2.4" strokeLinecap="round" />
+        <path d="M98 258C152 332 292 346 392 252" style={{ stroke: "var(--orbital-arc)" }} strokeWidth="2.8" strokeLinecap="round" />
+        {/* Orbital node dots */}
+        <circle cx="378" cy="148" r="8" style={{ fill: "var(--orbital-arc)" }} />
+        <circle cx="145" cy="316" r="4.8" style={{ fill: "var(--orbital-dot)" }} />
       </svg>
     </div>
   );
@@ -102,6 +151,7 @@ export default function HomePage() {
 
       <main id="main">
         <section className="hero" id="top" aria-labelledby="hero-title">
+          <HeroBackdrop />
           <div className="hero__inner page-width">
             <div className="hero__copy">
               <p className="eyebrow">A human story, still in progress</p>

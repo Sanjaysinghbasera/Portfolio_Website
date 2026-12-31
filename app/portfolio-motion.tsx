@@ -28,6 +28,8 @@ export function PortfolioMotion() {
         });
       };
 
+      setActive(sections[0].id);
+
       observer = new IntersectionObserver(
         (entries) => {
           const visible = entries

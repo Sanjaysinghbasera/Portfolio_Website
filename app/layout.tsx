@@ -51,7 +51,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#E5E5E3" },
+    { media: "(prefers-color-scheme: light)", color: "#ECECEF" },
     { media: "(prefers-color-scheme: dark)", color: "#11241B" },
   ],
   colorScheme: "light dark",
@@ -64,7 +64,7 @@ const themeInitScript = `(() => {
     const root = document.documentElement;
     root.dataset.theme = theme;
     root.style.colorScheme = theme;
-    const color = theme === "dark" ? "#11241B" : "#E5E5E3";
+    const color = theme === "dark" ? "#11241B" : "#ECECEF";
     document.querySelectorAll('meta[name="theme-color"]').forEach((meta) => {
       meta.setAttribute("content", color);
       meta.removeAttribute("media");
