@@ -1,10 +1,9 @@
 export const navigation = [
   { label: "Story", href: "#story", index: "01" },
   { label: "Practice", href: "#practice", index: "02" },
-  { label: "Learning", href: "#learning", index: "03" },
+  { label: "AI Eng Journey", href: "/ai-engineering-journey/", index: "03" },
   { label: "Projects", href: "#projects", index: "04" },
   { label: "Contact", href: "#contact", index: "05" },
-  { label: "AI Engineering Journey", href: "/ai-engineering-journey/", index: "06" },
 ];
 
 type CourseSkill = {
