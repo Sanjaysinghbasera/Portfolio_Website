@@ -1348,9 +1348,9 @@ html[data-theme="light"] .theme-splash-btn__text--to-dark { display: inline; }
 
 /* Footer (#0A2F1F) */
 .site-footer {
-  background: var(--surface-dark);
-  color: var(--text-light);
-  border-top: 1px solid var(--border-dark);
+  background: var(--background-secondary);
+  color: var(--text-secondary);
+  border-top: 1px solid var(--border);
 }
 
 .site-footer__inner {
@@ -1359,7 +1359,7 @@ html[data-theme="light"] .theme-splash-btn__text--to-dark { display: inline; }
   align-items: center;
   justify-content: space-between;
   gap: 24px;
-  color: var(--dark-text-quiet);
+  color: var(--text-secondary);
   font-family: $mono;
   font-size: 11px;
   letter-spacing: 1.5px;
@@ -1370,7 +1370,7 @@ html[data-theme="light"] .theme-splash-btn__text--to-dark { display: inline; }
   display: inline-flex;
   align-items: baseline;
   gap: 0.28em;
-  color: var(--text-light);
+  color: var(--hero-heading);
   font-family: $serif;
   font-size: 17px;
   font-weight: 600;
