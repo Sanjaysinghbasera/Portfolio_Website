@@ -1,11 +1,13 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { usePathname } from "next/navigation";
 import Lenis from "lenis";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 export function PortfolioMotion() {
+  const pathname = usePathname();
   const progressBarRef = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
@@ -120,13 +122,15 @@ export function PortfolioMotion() {
         );
       });
 
-      gsap.to(".orbital-art__grid", {
-        rotation: 360,
-        transformOrigin: "50% 50%",
-        duration: 72,
-        repeat: -1,
-        ease: "none",
-      });
+      if (document.querySelector(".orbital-art__grid")) {
+        gsap.to(".orbital-art__grid", {
+          rotation: 360,
+          transformOrigin: "50% 50%",
+          duration: 72,
+          repeat: -1,
+          ease: "none",
+        });
+      }
 
       if (progressBarRef.current) {
         const setProgress = gsap.quickSetter(progressBarRef.current, "scaleX");
@@ -152,7 +156,7 @@ export function PortfolioMotion() {
       context.revert();
       document.documentElement.classList.remove("motion-ready");
     };
-  }, []);
+  }, [pathname]);
 
   return <div className="reading-progress" aria-hidden="true"><span ref={progressBarRef} className="reading-progress__bar" /></div>;
 }

@@ -1,14 +1,21 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { contact, navigation, publicPath } from "./data";
 import { ThemeToggle } from "./theme-toggle";
 
 export function SiteHeader() {
+  const pathname = usePathname() ?? "/";
+  const isHome = pathname === "/" || pathname === "";
+
   return (
     <header className="site-header">
       <div className="site-header__inner page-width">
-        <a className="site-header__name" href="#top" aria-label={`${contact.name}, back to top`}>
+        <Link className="site-header__name" href={isHome ? "#top" : "/"} aria-label={`${contact.name}, back to top`}>
           {contact.name}
           <span>PORTFOLIO · 2026</span>
-        </a>
+        </Link>
 
         <div className="site-header__actions">
           <a className="site-header__cv" href={publicPath(contact.resume)} target="_blank" rel="noreferrer">
@@ -18,12 +25,32 @@ export function SiteHeader() {
         </div>
 
         <nav className="site-nav" aria-label="Main navigation">
-          {navigation.map((item) => (
-            <a key={item.href} href={item.href}>
-              <span className="site-nav__index">{item.index}</span>
-              {item.label}
-            </a>
-          ))}
+          {navigation.map((item) => {
+            const isSection = item.href.startsWith("#");
+            const isActiveRoute = !isSection && pathname.startsWith(item.href.replace(/\/$/, ""));
+
+            if (isSection && isHome) {
+              return (
+                <a key={item.href} href={item.href}>
+                  <span className="site-nav__index">{item.index}</span>
+                  {item.label}
+                </a>
+              );
+            }
+
+            const targetHref = isSection ? `/${item.href}` : item.href;
+            return (
+              <Link
+                key={item.href}
+                href={targetHref}
+                className={isActiveRoute ? "is-active" : undefined}
+                aria-current={isActiveRoute ? "page" : undefined}
+              >
+                <span className="site-nav__index">{item.index}</span>
+                {item.label}
+              </Link>
+            );
+          })}
         </nav>
       </div>
     </header>
