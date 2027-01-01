@@ -220,10 +220,16 @@ export default function HomePage() {
                 </Link>
               </div>
               <div className="roadmap-preview__path" aria-label="Roadmap focus areas" data-reveal>
-                <span>01 <b>Programming & computer science</b></span>
-                <span>02 <b>Data & machine learning</b></span>
-                <span>03 <b>Deep learning & generative AI</b></span>
-                <span>04 <b>AI systems & deployment</b></span>
+                <div className="roadmap-preview__path-heading">
+                  <span>THE LEARNING ARC</span>
+                  <span>04 STAGES</span>
+                </div>
+                <ol>
+                  <li><span>01</span><b>Programming & computer science</b></li>
+                  <li><span>02</span><b>Data & machine learning</b></li>
+                  <li><span>03</span><b>Deep learning & generative AI</b></li>
+                  <li><span>04</span><b>AI systems & deployment</b></li>
+                </ol>
               </div>
             </div>
           </div>
