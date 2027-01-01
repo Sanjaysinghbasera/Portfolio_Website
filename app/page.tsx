@@ -215,7 +215,7 @@ export default function HomePage() {
                 <p className="eyebrow eyebrow--muted">A direction to grow into</p>
                 <h2 id="roadmap-title">AI Engineering<br /><em>Journey.</em></h2>
                 <p>Explore the learning path I’m following, from programming and computer science foundations through data, machine learning, deep learning, LLMs, AI agents, and deployment.</p>
-                <Link className="button button--primary" href="/roadmap/">
+                <Link className="button button--primary" href="/ai-engineering-journey/">
                   Explore roadmap <span aria-hidden="true">↗</span>
                 </Link>
               </div>
