@@ -1,7 +1,7 @@
 import { Fragment } from "react";
-import Link from "next/link";
 import { contact, education, publicPath, splitFullName } from "./data";
 import { SiteHeader } from "./site-header";
+import { RoadmapDisplay } from "./roadmap-display";
 
 const ribbonItems = ["LEARN WITH INTENT", "BUILD WITH CARE", "STAY IN MOTION"];
 
@@ -207,31 +207,10 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="roadmap section-space" id="roadmap" aria-labelledby="roadmap-title">
+        <section className="roadmap section-space" id="roadmap" aria-labelledby="roadmap-progress-title">
           <div className="page-width">
             <SectionMarker number="03" label="THE ROADMAP" />
-            <div className="roadmap-preview">
-              <div className="roadmap-preview__copy" data-reveal>
-                <p className="eyebrow eyebrow--muted">A direction to grow into</p>
-                <h2 id="roadmap-title">AI Engineering<br /><em>Journey.</em></h2>
-                <p>Explore the learning path I’m following, from programming and computer science foundations through data, machine learning, deep learning, LLMs, AI agents, and deployment.</p>
-                <Link className="button button--primary" href="/ai-engineering-journey/">
-                  Explore roadmap <span aria-hidden="true">↗</span>
-                </Link>
-              </div>
-              <div className="roadmap-preview__path" aria-label="Roadmap focus areas" data-reveal>
-                <div className="roadmap-preview__path-heading">
-                  <span>THE LEARNING ARC</span>
-                  <span>04 STAGES</span>
-                </div>
-                <ol>
-                  <li><span>01</span><b>Programming & computer science</b></li>
-                  <li><span>02</span><b>Data & machine learning</b></li>
-                  <li><span>03</span><b>Deep learning & generative AI</b></li>
-                  <li><span>04</span><b>AI systems & deployment</b></li>
-                </ol>
-              </div>
-            </div>
+            <RoadmapDisplay />
           </div>
         </section>
 
